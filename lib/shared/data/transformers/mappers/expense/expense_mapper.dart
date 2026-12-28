@@ -24,6 +24,7 @@ extension ExpenseDtoMapper on ExpenseDto {
       category: category,
       latitude: latitude,
       longitude: longitude,
+      receiptImageUrl: receiptImageUrl,
     );
   }
 }
@@ -52,6 +53,7 @@ extension ExpenseEntityMapper on ExpenseEntity {
       category: category,
       latitude: latitude,
       longitude: longitude,
+      receiptImageUrl: receiptImageUrl,
     );
   }
 }

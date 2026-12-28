@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../../shared/enums/expense_category.dart';
 
 Color categoryColor(String category, bool isDark) {

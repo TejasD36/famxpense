@@ -79,7 +79,6 @@ enum ExpenseCategory {
   static const List<ExpenseCategory> selectableCategories = [
     ExpenseCategory.foodAndGroceries,
     ExpenseCategory.transportAndVehicle,
-    ExpenseCategory.shopping,
     ExpenseCategory.healthAndFitness,
     ExpenseCategory.billsAndRecharge,
     ExpenseCategory.rentHousing,

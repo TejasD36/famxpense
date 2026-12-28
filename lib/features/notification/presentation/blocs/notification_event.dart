@@ -7,4 +7,7 @@ sealed class NotificationEvent with _$NotificationEvent {
       MarkNotificationReadEvent;
   const factory NotificationEvent.delete({required String notificationId}) =
       DeleteNotificationEvent;
+  const factory NotificationEvent.markAllAsRead() =
+      MarkAllNotificationsReadEvent;
+  const factory NotificationEvent.deleteAll() = DeleteAllNotificationsEvent;
 }

@@ -25,6 +25,7 @@ sealed class ExpenseRemoteDto with _$ExpenseRemoteDto {
     String? category,
     double? latitude,
     double? longitude,
+    String? receiptImageUrl,
   }) = _ExpenseRemoteDto;
 
   factory ExpenseRemoteDto.fromJson(Map<String, dynamic> json) =>

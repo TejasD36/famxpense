@@ -43,4 +43,46 @@ class NotificationRemoteDatasourceImpl implements NotificationRemoteDatasource {
           return list;
         });
   }
+
+  @override
+  Future<void> markAllAsRead({required String userId}) async {
+    final snapshot = await _firestore
+        .collection(_collection)
+        .where('userId', isEqualTo: userId)
+        .get();
+    for (var i = 0; i < snapshot.docs.length; i += 450) {
+      final batch = _firestore.batch();
+      for (final doc in snapshot.docs.skip(i).take(450)) {
+        batch.update(doc.reference, {'isRead': true});
+      }
+      await batch.commit();
+    }
+  }
+
+  @override
+  Future<void> markAsRead(String notificationId) async {
+    await _firestore.collection(_collection).doc(notificationId).update({
+      'isRead': true,
+    });
+  }
+
+  @override
+  Future<void> deleteNotification(String notificationId) async {
+    await _firestore.collection(_collection).doc(notificationId).delete();
+  }
+
+  @override
+  Future<void> deleteAll({required String userId}) async {
+    final snapshot = await _firestore
+        .collection(_collection)
+        .where('userId', isEqualTo: userId)
+        .get();
+    for (var i = 0; i < snapshot.docs.length; i += 450) {
+      final batch = _firestore.batch();
+      for (final doc in snapshot.docs.skip(i).take(450)) {
+        batch.delete(doc.reference);
+      }
+      await batch.commit();
+    }
+  }
 }

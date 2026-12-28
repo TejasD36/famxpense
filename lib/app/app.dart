@@ -97,8 +97,9 @@ class _AppState extends State<App> {
             themeMode: state.themeMode,
             routerConfig: _router,
             builder: (context, child) {
+              final Widget appChild;
               if (kDebugMode) {
-                return Banner(
+                appChild = Banner(
                   location: BannerLocation.topStart,
                   message:
                       '${F.name}${F.appFlavor == Flavor.dev ? ' DEV' : ''}',
@@ -113,8 +114,12 @@ class _AppState extends State<App> {
                   textDirection: TextDirection.ltr,
                   child: child!,
                 );
+              } else {
+                appChild = child!;
               }
-              return child!;
+              // The Flushbar dependency still uses the legacy Flutter Material library.
+              // ignore: deprecated_member_use
+              return MaterialUiCompatibilityBridge(child: appChild);
             },
           );
         },

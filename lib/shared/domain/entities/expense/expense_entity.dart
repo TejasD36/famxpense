@@ -25,6 +25,7 @@ sealed class ExpenseEntity with _$ExpenseEntity {
     String? category,
     double? latitude,
     double? longitude,
+    String? receiptImageUrl,
   }) = _ExpenseEntity;
 
   factory ExpenseEntity.fromJson(Map<String, dynamic> json) =>

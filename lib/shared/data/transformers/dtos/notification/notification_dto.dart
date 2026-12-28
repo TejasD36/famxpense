@@ -15,6 +15,10 @@ sealed class NotificationDto with _$NotificationDto {
     @HiveField(5) String? relatedId,
     @HiveField(6) required DateTime createdAt,
     @HiveField(7) @Default(false) bool isRead,
+    @HiveField(8)
+    @JsonKey(includeFromJson: false, includeToJson: false)
+    @Default(false)
+    bool needsUpload,
   }) = _NotificationDto;
 
   factory NotificationDto.fromJson(Map<String, dynamic> json) =>

@@ -8,4 +8,7 @@ abstract interface class NotificationLocalDatasource {
   Future<void> markAsRead(String notificationId);
 
   Future<void> deleteNotification(String notificationId);
+  Future<void> markAllAsRead({required String userId});
+  Future<void> deleteAll({required String userId});
+  Future<void> markUploaded(String notificationId);
 }

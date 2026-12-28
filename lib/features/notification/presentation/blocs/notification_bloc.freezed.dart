@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'notification_bloc.dart';
@@ -9,6 +9,7 @@ part of 'notification_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -19,14 +20,14 @@ mixin _$NotificationEvent implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationEvent'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationEvent);
 }
 
 
@@ -35,7 +36,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationEvent()';
+    return 'NotificationEvent()';
 }
 
 
@@ -61,13 +62,15 @@ extension NotificationEventPatterns on NotificationEvent {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( LoadNotificationsEvent value)?  loadNotifications,TResult Function( MarkNotificationReadEvent value)?  markAsRead,TResult Function( DeleteNotificationEvent value)?  delete,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( LoadNotificationsEvent value)?  loadNotifications,TResult Function( MarkNotificationReadEvent value)?  markAsRead,TResult Function( DeleteNotificationEvent value)?  delete,TResult Function( MarkAllNotificationsReadEvent value)?  markAllAsRead,TResult Function( DeleteAllNotificationsEvent value)?  deleteAll,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case LoadNotificationsEvent() when loadNotifications != null:
 return loadNotifications(_that);case MarkNotificationReadEvent() when markAsRead != null:
 return markAsRead(_that);case DeleteNotificationEvent() when delete != null:
-return delete(_that);case _:
+return delete(_that);case MarkAllNotificationsReadEvent() when markAllAsRead != null:
+return markAllAsRead(_that);case DeleteAllNotificationsEvent() when deleteAll != null:
+return deleteAll(_that);case _:
   return orElse();
 
 }
@@ -85,13 +88,15 @@ return delete(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( LoadNotificationsEvent value)  loadNotifications,required TResult Function( MarkNotificationReadEvent value)  markAsRead,required TResult Function( DeleteNotificationEvent value)  delete,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( LoadNotificationsEvent value)  loadNotifications,required TResult Function( MarkNotificationReadEvent value)  markAsRead,required TResult Function( DeleteNotificationEvent value)  delete,required TResult Function( MarkAllNotificationsReadEvent value)  markAllAsRead,required TResult Function( DeleteAllNotificationsEvent value)  deleteAll,}){
 final _that = this;
 switch (_that) {
 case LoadNotificationsEvent():
 return loadNotifications(_that);case MarkNotificationReadEvent():
 return markAsRead(_that);case DeleteNotificationEvent():
-return delete(_that);}
+return delete(_that);case MarkAllNotificationsReadEvent():
+return markAllAsRead(_that);case DeleteAllNotificationsEvent():
+return deleteAll(_that);}
 }
 /// A variant of `map` that fallback to returning `null`.
 ///
@@ -105,13 +110,15 @@ return delete(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( LoadNotificationsEvent value)?  loadNotifications,TResult? Function( MarkNotificationReadEvent value)?  markAsRead,TResult? Function( DeleteNotificationEvent value)?  delete,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( LoadNotificationsEvent value)?  loadNotifications,TResult? Function( MarkNotificationReadEvent value)?  markAsRead,TResult? Function( DeleteNotificationEvent value)?  delete,TResult? Function( MarkAllNotificationsReadEvent value)?  markAllAsRead,TResult? Function( DeleteAllNotificationsEvent value)?  deleteAll,}){
 final _that = this;
 switch (_that) {
 case LoadNotificationsEvent() when loadNotifications != null:
 return loadNotifications(_that);case MarkNotificationReadEvent() when markAsRead != null:
 return markAsRead(_that);case DeleteNotificationEvent() when delete != null:
-return delete(_that);case _:
+return delete(_that);case MarkAllNotificationsReadEvent() when markAllAsRead != null:
+return markAllAsRead(_that);case DeleteAllNotificationsEvent() when deleteAll != null:
+return deleteAll(_that);case _:
   return null;
 
 }
@@ -128,12 +135,14 @@ return delete(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  loadNotifications,TResult Function( String notificationId)?  markAsRead,TResult Function( String notificationId)?  delete,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  loadNotifications,TResult Function( String notificationId)?  markAsRead,TResult Function( String notificationId)?  delete,TResult Function()?  markAllAsRead,TResult Function()?  deleteAll,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case LoadNotificationsEvent() when loadNotifications != null:
 return loadNotifications();case MarkNotificationReadEvent() when markAsRead != null:
 return markAsRead(_that.notificationId);case DeleteNotificationEvent() when delete != null:
-return delete(_that.notificationId);case _:
+return delete(_that.notificationId);case MarkAllNotificationsReadEvent() when markAllAsRead != null:
+return markAllAsRead();case DeleteAllNotificationsEvent() when deleteAll != null:
+return deleteAll();case _:
   return orElse();
 
 }
@@ -151,12 +160,14 @@ return delete(_that.notificationId);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  loadNotifications,required TResult Function( String notificationId)  markAsRead,required TResult Function( String notificationId)  delete,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  loadNotifications,required TResult Function( String notificationId)  markAsRead,required TResult Function( String notificationId)  delete,required TResult Function()  markAllAsRead,required TResult Function()  deleteAll,}) {final _that = this;
 switch (_that) {
 case LoadNotificationsEvent():
 return loadNotifications();case MarkNotificationReadEvent():
 return markAsRead(_that.notificationId);case DeleteNotificationEvent():
-return delete(_that.notificationId);}
+return delete(_that.notificationId);case MarkAllNotificationsReadEvent():
+return markAllAsRead();case DeleteAllNotificationsEvent():
+return deleteAll();}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -170,12 +181,14 @@ return delete(_that.notificationId);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  loadNotifications,TResult? Function( String notificationId)?  markAsRead,TResult? Function( String notificationId)?  delete,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  loadNotifications,TResult? Function( String notificationId)?  markAsRead,TResult? Function( String notificationId)?  delete,TResult? Function()?  markAllAsRead,TResult? Function()?  deleteAll,}) {final _that = this;
 switch (_that) {
 case LoadNotificationsEvent() when loadNotifications != null:
 return loadNotifications();case MarkNotificationReadEvent() when markAsRead != null:
 return markAsRead(_that.notificationId);case DeleteNotificationEvent() when delete != null:
-return delete(_that.notificationId);case _:
+return delete(_that.notificationId);case MarkAllNotificationsReadEvent() when markAllAsRead != null:
+return markAllAsRead();case DeleteAllNotificationsEvent() when deleteAll != null:
+return deleteAll();case _:
   return null;
 
 }
@@ -188,7 +201,7 @@ return delete(_that.notificationId);case _:
 
 class LoadNotificationsEvent with DiagnosticableTreeMixin implements NotificationEvent {
   const LoadNotificationsEvent();
-  
+
 
 
 
@@ -196,14 +209,14 @@ class LoadNotificationsEvent with DiagnosticableTreeMixin implements Notificatio
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationEvent.loadNotifications'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadNotificationsEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadNotificationsEvent);
 }
 
 
@@ -212,7 +225,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationEvent.loadNotifications()';
+    return 'NotificationEvent.loadNotifications()';
 }
 
 
@@ -226,7 +239,7 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 class MarkNotificationReadEvent with DiagnosticableTreeMixin implements NotificationEvent {
   const MarkNotificationReadEvent({required this.notificationId});
-  
+
 
  final  String notificationId;
 
@@ -239,23 +252,25 @@ $MarkNotificationReadEventCopyWith<MarkNotificationReadEvent> get copyWith => _$
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationEvent.markAsRead'))
     ..add(DiagnosticsProperty('notificationId', notificationId));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MarkNotificationReadEvent&&(identical(other.notificationId, notificationId) || other.notificationId == notificationId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is MarkNotificationReadEvent&&(identical(other.notificationId, notificationId) || other.notificationId == notificationId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,notificationId);
+int get hashCode {
+    return Object.hash(runtimeType,notificationId);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationEvent.markAsRead(notificationId: $notificationId)';
+    return 'NotificationEvent.markAsRead(notificationId: $notificationId)';
 }
 
 
@@ -298,7 +313,7 @@ as String,
 
 class DeleteNotificationEvent with DiagnosticableTreeMixin implements NotificationEvent {
   const DeleteNotificationEvent({required this.notificationId});
-  
+
 
  final  String notificationId;
 
@@ -311,23 +326,25 @@ $DeleteNotificationEventCopyWith<DeleteNotificationEvent> get copyWith => _$Dele
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationEvent.delete'))
     ..add(DiagnosticsProperty('notificationId', notificationId));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeleteNotificationEvent&&(identical(other.notificationId, notificationId) || other.notificationId == notificationId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is DeleteNotificationEvent&&(identical(other.notificationId, notificationId) || other.notificationId == notificationId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,notificationId);
+int get hashCode {
+    return Object.hash(runtimeType,notificationId);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationEvent.delete(notificationId: $notificationId)';
+    return 'NotificationEvent.delete(notificationId: $notificationId)';
 }
 
 
@@ -366,21 +383,26 @@ as String,
 }
 
 /// @nodoc
-mixin _$NotificationState implements DiagnosticableTreeMixin {
+
+
+class MarkAllNotificationsReadEvent with DiagnosticableTreeMixin implements NotificationEvent {
+  const MarkAllNotificationsReadEvent();
+
+
 
 
 
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
-    ..add(DiagnosticsProperty('type', 'NotificationState'))
+    properties
+    ..add(DiagnosticsProperty('type', 'NotificationEvent.markAllAsRead'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationState);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is MarkAllNotificationsReadEvent);
 }
 
 
@@ -389,7 +411,78 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationState()';
+    return 'NotificationEvent.markAllAsRead()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class DeleteAllNotificationsEvent with DiagnosticableTreeMixin implements NotificationEvent {
+  const DeleteAllNotificationsEvent();
+
+
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'NotificationEvent.deleteAll'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is DeleteAllNotificationsEvent);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'NotificationEvent.deleteAll()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+mixin _$NotificationState implements DiagnosticableTreeMixin {
+
+
+
+
+@override
+void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+    properties
+    ..add(DiagnosticsProperty('type', 'NotificationState'))
+    ;
+}
+
+@override
+bool operator ==(Object other) {
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
+    return 'NotificationState()';
 }
 
 
@@ -548,7 +641,7 @@ return error(_that.message);case _:
 
 class NotificationInitial with DiagnosticableTreeMixin implements NotificationState {
   const NotificationInitial();
-  
+
 
 
 
@@ -556,14 +649,14 @@ class NotificationInitial with DiagnosticableTreeMixin implements NotificationSt
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationState.initial'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationInitial);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationInitial);
 }
 
 
@@ -572,7 +665,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationState.initial()';
+    return 'NotificationState.initial()';
 }
 
 
@@ -586,7 +679,7 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 class NotificationLoading with DiagnosticableTreeMixin implements NotificationState {
   const NotificationLoading();
-  
+
 
 
 
@@ -594,14 +687,14 @@ class NotificationLoading with DiagnosticableTreeMixin implements NotificationSt
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationState.loading'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationLoading);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationLoading);
 }
 
 
@@ -610,7 +703,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationState.loading()';
+    return 'NotificationState.loading()';
 }
 
 
@@ -623,8 +716,8 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 
 class NotificationLoaded with DiagnosticableTreeMixin implements NotificationState {
-  const NotificationLoaded(final  List<NotificationDto> notifications): _notifications = notifications;
-  
+  const NotificationLoaded( List<NotificationDto> notifications): _notifications = notifications;
+
 
  final  List<NotificationDto> _notifications;
  List<NotificationDto> get notifications {
@@ -643,23 +736,25 @@ $NotificationLoadedCopyWith<NotificationLoaded> get copyWith => _$NotificationLo
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationState.loaded'))
     ..add(DiagnosticsProperty('notifications', notifications));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationLoaded&&const DeepCollectionEquality().equals(other._notifications, _notifications));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationLoaded&&const DeepCollectionEquality().equals(other.notifications, _notifications));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_notifications));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_notifications));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationState.loaded(notifications: $notifications)';
+    return 'NotificationState.loaded(notifications: $notifications)';
 }
 
 
@@ -702,7 +797,7 @@ as List<NotificationDto>,
 
 class NotificationError with DiagnosticableTreeMixin implements NotificationState {
   const NotificationError(this.message);
-  
+
 
  final  String message;
 
@@ -715,23 +810,25 @@ $NotificationErrorCopyWith<NotificationError> get copyWith => _$NotificationErro
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'NotificationState.error'))
     ..add(DiagnosticsProperty('message', message));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationError&&(identical(other.message, message) || other.message == message));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is NotificationError&&(identical(other.message, message) || other.message == message));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,message);
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'NotificationState.error(message: $message)';
+    return 'NotificationState.error(message: $message)';
 }
 
 

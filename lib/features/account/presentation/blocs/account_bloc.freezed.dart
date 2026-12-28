@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'account_bloc.dart';
@@ -9,6 +9,7 @@ part of 'account_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -19,14 +20,14 @@ mixin _$AccountEvent implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountEvent'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountEvent);
 }
 
 
@@ -35,7 +36,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountEvent()';
+    return 'AccountEvent()';
 }
 
 
@@ -202,14 +203,14 @@ class _LoadAccounts with DiagnosticableTreeMixin implements AccountEvent {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountEvent.loadAccounts'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoadAccounts);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoadAccounts);
 }
 
 
@@ -218,7 +219,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountEvent.loadAccounts()';
+    return 'AccountEvent.loadAccounts()';
 }
 
 
@@ -245,23 +246,25 @@ _$SaveAccountCopyWith<_SaveAccount> get copyWith => __$SaveAccountCopyWithImpl<_
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountEvent.saveAccount'))
     ..add(DiagnosticsProperty('account', account));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SaveAccount&&(identical(other.account, account) || other.account == account));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SaveAccount&&(identical(other.account, account) || other.account == account));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,account);
+int get hashCode {
+    return Object.hash(runtimeType,account);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountEvent.saveAccount(account: $account)';
+    return 'AccountEvent.saveAccount(account: $account)';
 }
 
 
@@ -326,23 +329,25 @@ _$DeleteAccountCopyWith<_DeleteAccount> get copyWith => __$DeleteAccountCopyWith
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountEvent.deleteAccount'))
     ..add(DiagnosticsProperty('accountId', accountId));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeleteAccount&&(identical(other.accountId, accountId) || other.accountId == accountId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DeleteAccount&&(identical(other.accountId, accountId) || other.accountId == accountId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,accountId);
+int get hashCode {
+    return Object.hash(runtimeType,accountId);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountEvent.deleteAccount(accountId: $accountId)';
+    return 'AccountEvent.deleteAccount(accountId: $accountId)';
 }
 
 
@@ -399,23 +404,25 @@ _$UpdateBalanceCopyWith<_UpdateBalance> get copyWith => __$UpdateBalanceCopyWith
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountEvent.updateBalance'))
     ..add(DiagnosticsProperty('accountId', accountId))..add(DiagnosticsProperty('newBalance', newBalance));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateBalance&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.newBalance, newBalance) || other.newBalance == newBalance));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UpdateBalance&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.newBalance, newBalance) || other.newBalance == newBalance));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,accountId,newBalance);
+int get hashCode {
+    return Object.hash(runtimeType,accountId,newBalance);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountEvent.updateBalance(accountId: $accountId, newBalance: $newBalance)';
+    return 'AccountEvent.updateBalance(accountId: $accountId, newBalance: $newBalance)';
 }
 
 
@@ -462,14 +469,14 @@ mixin _$AccountState implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountState'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountState);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountState);
 }
 
 
@@ -478,7 +485,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountState()';
+    return 'AccountState()';
 }
 
 
@@ -645,14 +652,14 @@ class _Initial with DiagnosticableTreeMixin implements AccountState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountState.initial'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial);
 }
 
 
@@ -661,7 +668,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountState.initial()';
+    return 'AccountState.initial()';
 }
 
 
@@ -683,14 +690,14 @@ class _Loading with DiagnosticableTreeMixin implements AccountState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountState.loading'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loading);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loading);
 }
 
 
@@ -699,7 +706,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountState.loading()';
+    return 'AccountState.loading()';
 }
 
 
@@ -712,7 +719,7 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 
 class _Loaded with DiagnosticableTreeMixin implements AccountState {
-  const _Loaded({final  List<AccountEntity> accounts = const []}): _accounts = accounts;
+  const _Loaded({ List<AccountEntity> accounts = const []}): _accounts = accounts;
   
 
  final  List<AccountEntity> _accounts;
@@ -732,23 +739,25 @@ _$LoadedCopyWith<_Loaded> get copyWith => __$LoadedCopyWithImpl<_Loaded>(this, _
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountState.loaded'))
     ..add(DiagnosticsProperty('accounts', accounts));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loaded&&const DeepCollectionEquality().equals(other._accounts, _accounts));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loaded&&const DeepCollectionEquality().equals(other.accounts, _accounts));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_accounts));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_accounts));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountState.loaded(accounts: $accounts)';
+    return 'AccountState.loaded(accounts: $accounts)';
 }
 
 
@@ -804,23 +813,25 @@ _$ErrorCopyWith<_Error> get copyWith => __$ErrorCopyWithImpl<_Error>(this, _$ide
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountState.error'))
     ..add(DiagnosticsProperty('message', message));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Error&&(identical(other.message, message) || other.message == message));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Error&&(identical(other.message, message) || other.message == message));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,message);
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountState.error(message: $message)';
+    return 'AccountState.error(message: $message)';
 }
 
 

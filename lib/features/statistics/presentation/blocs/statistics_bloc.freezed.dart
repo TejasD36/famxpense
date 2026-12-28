@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'statistics_bloc.dart';
@@ -9,6 +9,7 @@ part of 'statistics_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -24,23 +25,29 @@ $StatisticsEventCopyWith<StatisticsEvent> get copyWith => _$StatisticsEventCopyW
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as StatisticsEvent;
   properties
     ..add(DiagnosticsProperty('type', 'StatisticsEvent'))
-    ..add(DiagnosticsProperty('month', month))..add(DiagnosticsProperty('rangeStart', rangeStart))..add(DiagnosticsProperty('rangeEnd', rangeEnd));
+    ..add(DiagnosticsProperty('month', _this.month))..add(DiagnosticsProperty('rangeStart', _this.rangeStart))..add(DiagnosticsProperty('rangeEnd', _this.rangeEnd));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsEvent&&(identical(other.month, month) || other.month == month)&&(identical(other.rangeStart, rangeStart) || other.rangeStart == rangeStart)&&(identical(other.rangeEnd, rangeEnd) || other.rangeEnd == rangeEnd));
+  final _this = this as StatisticsEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsEvent&&(identical(other.month, _this.month) || other.month == _this.month)&&(identical(other.rangeStart, _this.rangeStart) || other.rangeStart == _this.rangeStart)&&(identical(other.rangeEnd, _this.rangeEnd) || other.rangeEnd == _this.rangeEnd));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,month,rangeStart,rangeEnd);
+int get hashCode {
+  final _this = this as StatisticsEvent;
+  return Object.hash(runtimeType,_this.month,_this.rangeStart,_this.rangeEnd);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'StatisticsEvent(month: $month, rangeStart: $rangeStart, rangeEnd: $rangeEnd)';
+  final _this = this as StatisticsEvent;
+  return 'StatisticsEvent(month: ${_this.month}, rangeStart: ${_this.rangeStart}, rangeEnd: ${_this.rangeEnd})';
 }
 
 
@@ -69,7 +76,7 @@ class _$StatisticsEventCopyWithImpl<$Res>
 /// Create a copy of StatisticsEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? month = freezed,Object? rangeStart = freezed,Object? rangeEnd = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(StatisticsEvent.load(
 month: freezed == month ? _self.month : month // ignore: cast_nullable_to_non_nullable
 as DateTime?,rangeStart: freezed == rangeStart ? _self.rangeStart : rangeStart // ignore: cast_nullable_to_non_nullable
 as DateTime?,rangeEnd: freezed == rangeEnd ? _self.rangeEnd : rangeEnd // ignore: cast_nullable_to_non_nullable
@@ -224,23 +231,25 @@ $LoadStatisticsEventCopyWith<LoadStatisticsEvent> get copyWith => _$LoadStatisti
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'StatisticsEvent.load'))
     ..add(DiagnosticsProperty('month', month))..add(DiagnosticsProperty('rangeStart', rangeStart))..add(DiagnosticsProperty('rangeEnd', rangeEnd));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadStatisticsEvent&&(identical(other.month, month) || other.month == month)&&(identical(other.rangeStart, rangeStart) || other.rangeStart == rangeStart)&&(identical(other.rangeEnd, rangeEnd) || other.rangeEnd == rangeEnd));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadStatisticsEvent&&(identical(other.month, month) || other.month == month)&&(identical(other.rangeStart, rangeStart) || other.rangeStart == rangeStart)&&(identical(other.rangeEnd, rangeEnd) || other.rangeEnd == rangeEnd));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,month,rangeStart,rangeEnd);
+int get hashCode {
+    return Object.hash(runtimeType,month,rangeStart,rangeEnd);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'StatisticsEvent.load(month: $month, rangeStart: $rangeStart, rangeEnd: $rangeEnd)';
+    return 'StatisticsEvent.load(month: $month, rangeStart: $rangeStart, rangeEnd: $rangeEnd)';
 }
 
 
@@ -288,14 +297,14 @@ mixin _$StatisticsState implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'StatisticsState'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsState);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsState);
 }
 
 
@@ -304,7 +313,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'StatisticsState()';
+    return 'StatisticsState()';
 }
 
 
@@ -471,14 +480,14 @@ class StatisticsInitial with DiagnosticableTreeMixin implements StatisticsState 
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'StatisticsState.initial'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsInitial);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsInitial);
 }
 
 
@@ -487,7 +496,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'StatisticsState.initial()';
+    return 'StatisticsState.initial()';
 }
 
 
@@ -509,14 +518,14 @@ class StatisticsLoading with DiagnosticableTreeMixin implements StatisticsState 
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'StatisticsState.loading'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsLoading);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsLoading);
 }
 
 
@@ -525,7 +534,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'StatisticsState.loading()';
+    return 'StatisticsState.loading()';
 }
 
 
@@ -538,7 +547,7 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 
 class StatisticsLoaded with DiagnosticableTreeMixin implements StatisticsState {
-  const StatisticsLoaded({required this.selectedYear, required this.selectedMonth, required this.totalSpent, required this.totalDeposited, required this.expenseCount, required this.depositCount, required final  Map<String, double> categoryTotals, required final  Map<int, double> dailyTotals, required final  Map<String, double> expenseTypeTotals, required final  List<AccountStat> accountStats, required final  List<TransactionItem> transactions, required final  List<MonthComparison> monthComparisons}): _categoryTotals = categoryTotals,_dailyTotals = dailyTotals,_expenseTypeTotals = expenseTypeTotals,_accountStats = accountStats,_transactions = transactions,_monthComparisons = monthComparisons;
+  const StatisticsLoaded({required this.selectedYear, required this.selectedMonth, required this.totalSpent, required this.totalDeposited, required this.expenseCount, required this.depositCount, required  Map<String, double> categoryTotals, required  Map<int, double> dailyTotals, required  Map<String, double> expenseTypeTotals, required  List<AccountStat> accountStats, required  List<TransactionItem> transactions, required  List<MonthComparison> monthComparisons}): _categoryTotals = categoryTotals,_dailyTotals = dailyTotals,_expenseTypeTotals = expenseTypeTotals,_accountStats = accountStats,_transactions = transactions,_monthComparisons = monthComparisons;
   
 
  final  int selectedYear;
@@ -599,23 +608,25 @@ $StatisticsLoadedCopyWith<StatisticsLoaded> get copyWith => _$StatisticsLoadedCo
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'StatisticsState.loaded'))
     ..add(DiagnosticsProperty('selectedYear', selectedYear))..add(DiagnosticsProperty('selectedMonth', selectedMonth))..add(DiagnosticsProperty('totalSpent', totalSpent))..add(DiagnosticsProperty('totalDeposited', totalDeposited))..add(DiagnosticsProperty('expenseCount', expenseCount))..add(DiagnosticsProperty('depositCount', depositCount))..add(DiagnosticsProperty('categoryTotals', categoryTotals))..add(DiagnosticsProperty('dailyTotals', dailyTotals))..add(DiagnosticsProperty('expenseTypeTotals', expenseTypeTotals))..add(DiagnosticsProperty('accountStats', accountStats))..add(DiagnosticsProperty('transactions', transactions))..add(DiagnosticsProperty('monthComparisons', monthComparisons));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsLoaded&&(identical(other.selectedYear, selectedYear) || other.selectedYear == selectedYear)&&(identical(other.selectedMonth, selectedMonth) || other.selectedMonth == selectedMonth)&&(identical(other.totalSpent, totalSpent) || other.totalSpent == totalSpent)&&(identical(other.totalDeposited, totalDeposited) || other.totalDeposited == totalDeposited)&&(identical(other.expenseCount, expenseCount) || other.expenseCount == expenseCount)&&(identical(other.depositCount, depositCount) || other.depositCount == depositCount)&&const DeepCollectionEquality().equals(other._categoryTotals, _categoryTotals)&&const DeepCollectionEquality().equals(other._dailyTotals, _dailyTotals)&&const DeepCollectionEquality().equals(other._expenseTypeTotals, _expenseTypeTotals)&&const DeepCollectionEquality().equals(other._accountStats, _accountStats)&&const DeepCollectionEquality().equals(other._transactions, _transactions)&&const DeepCollectionEquality().equals(other._monthComparisons, _monthComparisons));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsLoaded&&(identical(other.selectedYear, selectedYear) || other.selectedYear == selectedYear)&&(identical(other.selectedMonth, selectedMonth) || other.selectedMonth == selectedMonth)&&(identical(other.totalSpent, totalSpent) || other.totalSpent == totalSpent)&&(identical(other.totalDeposited, totalDeposited) || other.totalDeposited == totalDeposited)&&(identical(other.expenseCount, expenseCount) || other.expenseCount == expenseCount)&&(identical(other.depositCount, depositCount) || other.depositCount == depositCount)&&const DeepCollectionEquality().equals(other.categoryTotals, _categoryTotals)&&const DeepCollectionEquality().equals(other.dailyTotals, _dailyTotals)&&const DeepCollectionEquality().equals(other.expenseTypeTotals, _expenseTypeTotals)&&const DeepCollectionEquality().equals(other.accountStats, _accountStats)&&const DeepCollectionEquality().equals(other.transactions, _transactions)&&const DeepCollectionEquality().equals(other.monthComparisons, _monthComparisons));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,selectedYear,selectedMonth,totalSpent,totalDeposited,expenseCount,depositCount,const DeepCollectionEquality().hash(_categoryTotals),const DeepCollectionEquality().hash(_dailyTotals),const DeepCollectionEquality().hash(_expenseTypeTotals),const DeepCollectionEquality().hash(_accountStats),const DeepCollectionEquality().hash(_transactions),const DeepCollectionEquality().hash(_monthComparisons));
+int get hashCode {
+    return Object.hash(runtimeType,selectedYear,selectedMonth,totalSpent,totalDeposited,expenseCount,depositCount,const DeepCollectionEquality().hash(_categoryTotals),const DeepCollectionEquality().hash(_dailyTotals),const DeepCollectionEquality().hash(_expenseTypeTotals),const DeepCollectionEquality().hash(_accountStats),const DeepCollectionEquality().hash(_transactions),const DeepCollectionEquality().hash(_monthComparisons));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'StatisticsState.loaded(selectedYear: $selectedYear, selectedMonth: $selectedMonth, totalSpent: $totalSpent, totalDeposited: $totalDeposited, expenseCount: $expenseCount, depositCount: $depositCount, categoryTotals: $categoryTotals, dailyTotals: $dailyTotals, expenseTypeTotals: $expenseTypeTotals, accountStats: $accountStats, transactions: $transactions, monthComparisons: $monthComparisons)';
+    return 'StatisticsState.loaded(selectedYear: $selectedYear, selectedMonth: $selectedMonth, totalSpent: $totalSpent, totalDeposited: $totalDeposited, expenseCount: $expenseCount, depositCount: $depositCount, categoryTotals: $categoryTotals, dailyTotals: $dailyTotals, expenseTypeTotals: $expenseTypeTotals, accountStats: $accountStats, transactions: $transactions, monthComparisons: $monthComparisons)';
 }
 
 
@@ -682,23 +693,25 @@ $StatisticsErrorCopyWith<StatisticsError> get copyWith => _$StatisticsErrorCopyW
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'StatisticsState.error'))
     ..add(DiagnosticsProperty('message', message));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsError&&(identical(other.message, message) || other.message == message));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is StatisticsError&&(identical(other.message, message) || other.message == message));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,message);
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'StatisticsState.error(message: $message)';
+    return 'StatisticsState.error(message: $message)';
 }
 
 

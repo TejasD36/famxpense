@@ -9,6 +9,8 @@ import '../../../auth/presentation/bloc/auth_bloc.dart';
 import '../../../partners/data/datasources/remote/partnership_remote_datasource.dart';
 import '../../../partners/data/transformers/mappers/partnership_remote_mapper.dart';
 import '../../xcore.dart';
+import '../../../../core/services/image_picker/image_picker_service.dart';
+import '../../../../core/services/storage/supabase_storage_service.dart';
 
 class AddExpenseScreen extends StatefulWidget {
   final ExpenseEntity? editExpense;
@@ -28,11 +30,13 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
   ExpenseType _expenseType = ExpenseType.personal;
   SplitType _splitType = SplitType.equal;
   String? _category = ExpenseCategory.other.name;
+  PreparedPickedImage? _receiptImage;
 
   AccountEntity? _selectedAccount;
   List<AccountEntity> _accounts = [];
   List<PartnershipEntity> _connectedPartners = [];
   List<PartnershipEntity> _selectedPartners = [];
+  bool _autoSelectedPartnerForCurrentSharedType = false;
   final Map<String, double> _manualAmounts = {};
   final Map<String, TextEditingController> _manualControllers = {};
 
@@ -56,6 +60,24 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
     super.initState();
     _prefillEditExpense();
     _loadData();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _restoreLostReceipt());
+  }
+
+  Future<void> _restoreLostReceipt() async {
+    try {
+      final recovered = await sl<ImagePickerService>().takeRecoveredImage(
+        context: context,
+        purpose: ImagePickPurpose.receipt,
+      );
+      if (recovered != null && mounted) {
+        setState(() => _receiptImage = recovered);
+        AppFlushbar.show(context: context, message: 'Recovered your receipt photo.', type: AppFlushbarType.success);
+      }
+    } catch (e) {
+      if (mounted) {
+        AppFlushbar.show(context: context, message: 'Could not recover the receipt photo: $e', type: AppFlushbarType.error);
+      }
+    }
   }
 
   void _prefillEditExpense() {
@@ -116,8 +138,26 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
         _selectedAccount = selected;
         if (_isEditMode) {
           _selectedPartners = selectedPartners;
+        } else {
+          _autoSelectFirstPartnerForNewSharedExpense();
         }
       });
+    }
+  }
+
+  void _autoSelectFirstPartnerForNewSharedExpense() {
+    if (_isEditMode ||
+        _expenseType != ExpenseType.shared ||
+        _selectedPartners.isNotEmpty ||
+        _connectedPartners.isEmpty ||
+        _autoSelectedPartnerForCurrentSharedType) {
+      return;
+    }
+
+    _selectedPartners = [_connectedPartners.first];
+    _autoSelectedPartnerForCurrentSharedType = true;
+    if (_splitType == SplitType.manual) {
+      _initManualAmounts();
     }
   }
 
@@ -217,7 +257,35 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
     });
   }
 
-  void _submit() {
+  Future<void> _pickReceipt() async {
+    try {
+      final picked = await sl<ImagePickerService>().pickAndPrepare(
+        context: context,
+        purpose: ImagePickPurpose.receipt,
+      );
+      if (picked != null && mounted) setState(() => _receiptImage = picked);
+    } on ImageTooLargeException {
+      if (mounted) {
+        AppFlushbar.show(
+          context: context,
+          message: 'This image could not be compressed below 1 MB. Choose a smaller photo.',
+          type: AppFlushbarType.error,
+        );
+      }
+    } on ImagePickCancelledException {
+      return;
+    } catch (e) {
+      if (mounted) {
+        AppFlushbar.show(
+          context: context,
+          message: 'Could not open or prepare the receipt photo: $e',
+          type: AppFlushbarType.error,
+        );
+      }
+    }
+  }
+
+  Future<void> _submit() async {
     if (!_formKey.currentState!.validate()) {
       AppFlushbar.show(context: context, message: 'Please fill all required fields (Title and Amount)', type: AppFlushbarType.error);
       return;
@@ -331,6 +399,28 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
       return ExpenseParticipantEntity(userId: participantId, amount: share);
     }).toList();
 
+    var receiptImageUrl = original?.receiptImageUrl;
+    if (_receiptImage != null) {
+      try {
+        receiptImageUrl = await sl<SupabaseStorageService>().upload(
+          bucket: SupabaseStorageService.receiptBucket,
+          userId: currentUserId,
+          fileName: _receiptImage!.name,
+          bytes: _receiptImage!.bytes,
+          contentType: 'image/jpeg',
+        );
+      } catch (e) {
+        if (mounted) {
+          AppFlushbar.show(
+            context: context,
+            message: 'Could not upload receipt: $e',
+            type: AppFlushbarType.error,
+          );
+        }
+        return;
+      }
+    }
+    if (!mounted) return;
     final expense = ExpenseEntity(
       id: original?.id ?? const Uuid().v4(),
       title: _titleController.text.trim(),
@@ -349,6 +439,7 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
       syncStatus: SyncStatus.pending,
       latitude: _latitude,
       longitude: _longitude,
+      receiptImageUrl: receiptImageUrl,
     );
     if (original == null) {
       context.read<AddExpenseBloc>().add(AddExpenseEvent.submit(expense));
@@ -710,6 +801,10 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
                             _expenseType = value;
                             if (_expenseType != ExpenseType.shared) {
                               _selectedPartners = [];
+                              _autoSelectedPartnerForCurrentSharedType = false;
+                            } else {
+                              _autoSelectedPartnerForCurrentSharedType = false;
+                              _autoSelectFirstPartnerForNewSharedExpense();
                             }
                           });
                         },
@@ -732,6 +827,36 @@ class _AddExpenseScreenState extends State<AddExpenseScreen> {
                                 return null;
                               },
                             ),
+                            const SizedBox(height: 8),
+                            Align(
+                              alignment: Alignment.centerLeft,
+                              child: OutlinedButton.icon(
+                                onPressed: _canEditFinancialFields ? _pickReceipt : null,
+                                icon: Icon(_receiptImage == null && widget.editExpense?.receiptImageUrl == null ? Icons.add_photo_alternate_outlined : Icons.receipt_long_rounded),
+                                label: Text(_receiptImage?.name ?? (widget.editExpense?.receiptImageUrl == null ? 'Add receipt image' : 'Replace receipt image')),
+                              ),
+                            ),
+                            if (_receiptImage != null) ...[
+                              const SizedBox(height: 8),
+                              ClipRRect(
+                                borderRadius: BorderRadius.circular(12),
+                                child: Image.memory(
+                                  _receiptImage!.bytes,
+                                  height: 160,
+                                  width: double.infinity,
+                                  fit: BoxFit.cover,
+                                  semanticLabel: 'Selected receipt preview',
+                                ),
+                              ),
+                              const SizedBox(height: 4),
+                              Align(
+                                alignment: Alignment.centerLeft,
+                                child: Text(
+                                  '${(_receiptImage!.bytes.lengthInBytes / 1000).toStringAsFixed(0)} KB · JPEG',
+                                  style: Theme.of(context).textTheme.bodySmall,
+                                ),
+                              ),
+                            ],
                             const SizedBox(height: 12),
                             _ResponsiveFieldRow(first: _categoryField(), second: _accountField()),
                           ],

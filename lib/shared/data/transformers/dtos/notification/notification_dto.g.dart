@@ -25,13 +25,14 @@ class NotificationDtoAdapter extends TypeAdapter<NotificationDto> {
       relatedId: fields[5] as String?,
       createdAt: fields[6] as DateTime,
       isRead: fields[7] == null ? false : fields[7] as bool,
+      needsUpload: fields[8] == null ? false : fields[8] as bool,
     );
   }
 
   @override
   void write(BinaryWriter writer, NotificationDto obj) {
     writer
-      ..writeByte(8)
+      ..writeByte(9)
       ..writeByte(0)
       ..write(obj.id)
       ..writeByte(1)
@@ -47,7 +48,9 @@ class NotificationDtoAdapter extends TypeAdapter<NotificationDto> {
       ..writeByte(6)
       ..write(obj.createdAt)
       ..writeByte(7)
-      ..write(obj.isRead);
+      ..write(obj.isRead)
+      ..writeByte(8)
+      ..write(obj.needsUpload);
   }
 
   @override
@@ -95,4 +98,5 @@ const _$NotificationTypeEnumMap = {
   NotificationType.settlementRequest: 'settlementRequest',
   NotificationType.settlementConfirmed: 'settlementConfirmed',
   NotificationType.settlementRejected: 'settlementRejected',
+  NotificationType.lowBalance: 'lowBalance',
 };

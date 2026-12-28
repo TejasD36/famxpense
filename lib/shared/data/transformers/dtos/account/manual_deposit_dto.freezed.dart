@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'manual_deposit_dto.dart';
@@ -9,6 +9,7 @@ part of 'manual_deposit_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,29 @@ $ManualDepositDtoCopyWith<ManualDepositDto> get copyWith => _$ManualDepositDtoCo
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as ManualDepositDto;
   properties
     ..add(DiagnosticsProperty('type', 'ManualDepositDto'))
-    ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('accountId', accountId))..add(DiagnosticsProperty('amount', amount))..add(DiagnosticsProperty('description', description))..add(DiagnosticsProperty('createdAt', createdAt))..add(DiagnosticsProperty('balanceApplied', balanceApplied))..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('previousBalance', previousBalance))..add(DiagnosticsProperty('newBalance', newBalance))..add(DiagnosticsProperty('isBalanceEdit', isBalanceEdit))..add(DiagnosticsProperty('synced', synced));
+    ..add(DiagnosticsProperty('id', _this.id))..add(DiagnosticsProperty('accountId', _this.accountId))..add(DiagnosticsProperty('amount', _this.amount))..add(DiagnosticsProperty('description', _this.description))..add(DiagnosticsProperty('createdAt', _this.createdAt))..add(DiagnosticsProperty('balanceApplied', _this.balanceApplied))..add(DiagnosticsProperty('userId', _this.userId))..add(DiagnosticsProperty('previousBalance', _this.previousBalance))..add(DiagnosticsProperty('newBalance', _this.newBalance))..add(DiagnosticsProperty('isBalanceEdit', _this.isBalanceEdit))..add(DiagnosticsProperty('synced', _this.synced));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ManualDepositDto&&(identical(other.id, id) || other.id == id)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.balanceApplied, balanceApplied) || other.balanceApplied == balanceApplied)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.previousBalance, previousBalance) || other.previousBalance == previousBalance)&&(identical(other.newBalance, newBalance) || other.newBalance == newBalance)&&(identical(other.isBalanceEdit, isBalanceEdit) || other.isBalanceEdit == isBalanceEdit)&&(identical(other.synced, synced) || other.synced == synced));
+  final _this = this as ManualDepositDto;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ManualDepositDto&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.accountId, _this.accountId) || other.accountId == _this.accountId)&&(identical(other.amount, _this.amount) || other.amount == _this.amount)&&(identical(other.description, _this.description) || other.description == _this.description)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.balanceApplied, _this.balanceApplied) || other.balanceApplied == _this.balanceApplied)&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.previousBalance, _this.previousBalance) || other.previousBalance == _this.previousBalance)&&(identical(other.newBalance, _this.newBalance) || other.newBalance == _this.newBalance)&&(identical(other.isBalanceEdit, _this.isBalanceEdit) || other.isBalanceEdit == _this.isBalanceEdit)&&(identical(other.synced, _this.synced) || other.synced == _this.synced));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,accountId,amount,description,createdAt,balanceApplied,userId,previousBalance,newBalance,isBalanceEdit,synced);
+int get hashCode {
+  final _this = this as ManualDepositDto;
+  return Object.hash(runtimeType,_this.id,_this.accountId,_this.amount,_this.description,_this.createdAt,_this.balanceApplied,_this.userId,_this.previousBalance,_this.newBalance,_this.isBalanceEdit,_this.synced);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ManualDepositDto(id: $id, accountId: $accountId, amount: $amount, description: $description, createdAt: $createdAt, balanceApplied: $balanceApplied, userId: $userId, previousBalance: $previousBalance, newBalance: $newBalance, isBalanceEdit: $isBalanceEdit, synced: $synced)';
+  final _this = this as ManualDepositDto;
+  return 'ManualDepositDto(id: ${_this.id}, accountId: ${_this.accountId}, amount: ${_this.amount}, description: ${_this.description}, createdAt: ${_this.createdAt}, balanceApplied: ${_this.balanceApplied}, userId: ${_this.userId}, previousBalance: ${_this.previousBalance}, newBalance: ${_this.newBalance}, isBalanceEdit: ${_this.isBalanceEdit}, synced: ${_this.synced})';
 }
 
 
@@ -72,7 +79,7 @@ class _$ManualDepositDtoCopyWithImpl<$Res>
 /// Create a copy of ManualDepositDto
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? accountId = null,Object? amount = null,Object? description = null,Object? createdAt = null,Object? balanceApplied = null,Object? userId = null,Object? previousBalance = freezed,Object? newBalance = freezed,Object? isBalanceEdit = null,Object? synced = null,}) {
-  return _then(_self.copyWith(
+  return _then(ManualDepositDto(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,accountId: null == accountId ? _self.accountId : accountId // ignore: cast_nullable_to_non_nullable
 as String,amount: null == amount ? _self.amount : amount // ignore: cast_nullable_to_non_nullable
@@ -246,23 +253,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ManualDepositDto'))
     ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('accountId', accountId))..add(DiagnosticsProperty('amount', amount))..add(DiagnosticsProperty('description', description))..add(DiagnosticsProperty('createdAt', createdAt))..add(DiagnosticsProperty('balanceApplied', balanceApplied))..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('previousBalance', previousBalance))..add(DiagnosticsProperty('newBalance', newBalance))..add(DiagnosticsProperty('isBalanceEdit', isBalanceEdit))..add(DiagnosticsProperty('synced', synced));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ManualDepositDto&&(identical(other.id, id) || other.id == id)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.balanceApplied, balanceApplied) || other.balanceApplied == balanceApplied)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.previousBalance, previousBalance) || other.previousBalance == previousBalance)&&(identical(other.newBalance, newBalance) || other.newBalance == newBalance)&&(identical(other.isBalanceEdit, isBalanceEdit) || other.isBalanceEdit == isBalanceEdit)&&(identical(other.synced, synced) || other.synced == synced));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ManualDepositDto&&(identical(other.id, id) || other.id == id)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.description, description) || other.description == description)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.balanceApplied, balanceApplied) || other.balanceApplied == balanceApplied)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.previousBalance, previousBalance) || other.previousBalance == previousBalance)&&(identical(other.newBalance, newBalance) || other.newBalance == newBalance)&&(identical(other.isBalanceEdit, isBalanceEdit) || other.isBalanceEdit == isBalanceEdit)&&(identical(other.synced, synced) || other.synced == synced));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,accountId,amount,description,createdAt,balanceApplied,userId,previousBalance,newBalance,isBalanceEdit,synced);
+int get hashCode {
+    return Object.hash(runtimeType,id,accountId,amount,description,createdAt,balanceApplied,userId,previousBalance,newBalance,isBalanceEdit,synced);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ManualDepositDto(id: $id, accountId: $accountId, amount: $amount, description: $description, createdAt: $createdAt, balanceApplied: $balanceApplied, userId: $userId, previousBalance: $previousBalance, newBalance: $newBalance, isBalanceEdit: $isBalanceEdit, synced: $synced)';
+    return 'ManualDepositDto(id: $id, accountId: $accountId, amount: $amount, description: $description, createdAt: $createdAt, balanceApplied: $balanceApplied, userId: $userId, previousBalance: $previousBalance, newBalance: $newBalance, isBalanceEdit: $isBalanceEdit, synced: $synced)';
 }
 
 

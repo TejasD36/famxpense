@@ -13,14 +13,13 @@ dependencies:
     sdk: flutter
 
   another_flushbar: ^2.2.4
-  animated_bottom_navigation_bar: ^1.4.0
   cached_network_image: ^3.4.1
-  cloud_firestore: ^6.4.0
+  cloud_firestore: ^7.3.0
   collection: ^1.19.1
   cupertino_icons: ^1.0.8
-  firebase_auth: ^6.5.0
-  firebase_core: ^4.8.0
-  firebase_storage: ^13.4.0
+  firebase_auth: ^7.2.0
+  firebase_core: ^5.3.0
+  firebase_storage: ^14.2.0
   flutter_animate: ^4.5.2
   flutter_bloc: ^9.1.1
   freezed_annotation: ^3.1.0
@@ -31,7 +30,7 @@ dependencies:
   hydrated_bloc: ^11.0.0
   internet_connection_checker: ^3.0.1
   intl: ^0.20.2
-  json_annotation: ^4.11.0
+  json_annotation: ^4.12.0
   logger: ^2.7.0
   lottie: ^3.3.3
   package_info_plus: ^10.2.2
@@ -43,6 +42,11 @@ dependencies:
   csv: ^8.0.0
   google_maps_flutter: ^2.12.0
   geolocator: ^13.0.2
+  supabase_flutter: ^2.18.6
+  image_picker: ^1.2.4
+  material_ui: ^1.14.0
+  flutter_image_compress: ^2.5.2
+  image_cropper: ^14.1.0
 
 dev_dependencies:
   bloc_test: ^10.0.0
@@ -54,7 +58,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
-  freezed: ^3.2.5
+  freezed: ^4.0.3
   hive_ce_generator: ^1.11.1
   json_serializable: ^6.11.2
   mocktail: ^1.0.4

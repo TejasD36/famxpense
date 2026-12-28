@@ -14,4 +14,6 @@ enum NotificationType {
   settlementConfirmed,
   @HiveField(4)
   settlementRejected,
+  @HiveField(5)
+  lowBalance,
 }

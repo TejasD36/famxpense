@@ -57,5 +57,10 @@ void main() {
       expect(labels.toSet().length, labels.length,
           reason: 'All labels must be unique');
     });
+
+    test('selectable categories use Personal Care & Shopping only', () {
+      expect(ExpenseCategory.selectableCategories, isNot(contains(ExpenseCategory.shopping)));
+      expect(ExpenseCategory.selectableCategories, contains(ExpenseCategory.personalCareAndShopping));
+    });
   });
 }

@@ -29,6 +29,7 @@ extension ExpenseRemoteMapper on ExpenseEntity {
       category: category,
       latitude: latitude,
       longitude: longitude,
+      receiptImageUrl: receiptImageUrl,
     );
   }
 }
@@ -70,6 +71,7 @@ extension ExpenseRemoteDtoMapper on ExpenseRemoteDto {
       category: category,
       latitude: latitude,
       longitude: longitude,
+      receiptImageUrl: receiptImageUrl,
     );
   }
 }

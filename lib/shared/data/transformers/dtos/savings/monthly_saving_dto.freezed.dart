@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'monthly_saving_dto.dart';
@@ -9,6 +9,7 @@ part of 'monthly_saving_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,29 @@ $MonthlySavingDtoCopyWith<MonthlySavingDto> get copyWith => _$MonthlySavingDtoCo
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as MonthlySavingDto;
   properties
     ..add(DiagnosticsProperty('type', 'MonthlySavingDto'))
-    ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('accountId', accountId))..add(DiagnosticsProperty('year', year))..add(DiagnosticsProperty('month', month))..add(DiagnosticsProperty('goalAmount', goalAmount))..add(DiagnosticsProperty('savedAmount', savedAmount))..add(DiagnosticsProperty('openingBalance', openingBalance))..add(DiagnosticsProperty('closingBalance', closingBalance))..add(DiagnosticsProperty('achievementPercent', achievementPercent))..add(DiagnosticsProperty('isCompleted', isCompleted))..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('syncStatus', syncStatus))..add(DiagnosticsProperty('updatedAt', updatedAt));
+    ..add(DiagnosticsProperty('id', _this.id))..add(DiagnosticsProperty('accountId', _this.accountId))..add(DiagnosticsProperty('year', _this.year))..add(DiagnosticsProperty('month', _this.month))..add(DiagnosticsProperty('goalAmount', _this.goalAmount))..add(DiagnosticsProperty('savedAmount', _this.savedAmount))..add(DiagnosticsProperty('openingBalance', _this.openingBalance))..add(DiagnosticsProperty('closingBalance', _this.closingBalance))..add(DiagnosticsProperty('achievementPercent', _this.achievementPercent))..add(DiagnosticsProperty('isCompleted', _this.isCompleted))..add(DiagnosticsProperty('userId', _this.userId))..add(DiagnosticsProperty('syncStatus', _this.syncStatus))..add(DiagnosticsProperty('updatedAt', _this.updatedAt));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is MonthlySavingDto&&(identical(other.id, id) || other.id == id)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.year, year) || other.year == year)&&(identical(other.month, month) || other.month == month)&&(identical(other.goalAmount, goalAmount) || other.goalAmount == goalAmount)&&(identical(other.savedAmount, savedAmount) || other.savedAmount == savedAmount)&&(identical(other.openingBalance, openingBalance) || other.openingBalance == openingBalance)&&(identical(other.closingBalance, closingBalance) || other.closingBalance == closingBalance)&&(identical(other.achievementPercent, achievementPercent) || other.achievementPercent == achievementPercent)&&(identical(other.isCompleted, isCompleted) || other.isCompleted == isCompleted)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.syncStatus, syncStatus) || other.syncStatus == syncStatus)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+  final _this = this as MonthlySavingDto;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is MonthlySavingDto&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.accountId, _this.accountId) || other.accountId == _this.accountId)&&(identical(other.year, _this.year) || other.year == _this.year)&&(identical(other.month, _this.month) || other.month == _this.month)&&(identical(other.goalAmount, _this.goalAmount) || other.goalAmount == _this.goalAmount)&&(identical(other.savedAmount, _this.savedAmount) || other.savedAmount == _this.savedAmount)&&(identical(other.openingBalance, _this.openingBalance) || other.openingBalance == _this.openingBalance)&&(identical(other.closingBalance, _this.closingBalance) || other.closingBalance == _this.closingBalance)&&(identical(other.achievementPercent, _this.achievementPercent) || other.achievementPercent == _this.achievementPercent)&&(identical(other.isCompleted, _this.isCompleted) || other.isCompleted == _this.isCompleted)&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.syncStatus, _this.syncStatus) || other.syncStatus == _this.syncStatus)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,accountId,year,month,goalAmount,savedAmount,openingBalance,closingBalance,achievementPercent,isCompleted,userId,syncStatus,updatedAt);
+int get hashCode {
+  final _this = this as MonthlySavingDto;
+  return Object.hash(runtimeType,_this.id,_this.accountId,_this.year,_this.month,_this.goalAmount,_this.savedAmount,_this.openingBalance,_this.closingBalance,_this.achievementPercent,_this.isCompleted,_this.userId,_this.syncStatus,_this.updatedAt);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'MonthlySavingDto(id: $id, accountId: $accountId, year: $year, month: $month, goalAmount: $goalAmount, savedAmount: $savedAmount, openingBalance: $openingBalance, closingBalance: $closingBalance, achievementPercent: $achievementPercent, isCompleted: $isCompleted, userId: $userId, syncStatus: $syncStatus, updatedAt: $updatedAt)';
+  final _this = this as MonthlySavingDto;
+  return 'MonthlySavingDto(id: ${_this.id}, accountId: ${_this.accountId}, year: ${_this.year}, month: ${_this.month}, goalAmount: ${_this.goalAmount}, savedAmount: ${_this.savedAmount}, openingBalance: ${_this.openingBalance}, closingBalance: ${_this.closingBalance}, achievementPercent: ${_this.achievementPercent}, isCompleted: ${_this.isCompleted}, userId: ${_this.userId}, syncStatus: ${_this.syncStatus}, updatedAt: ${_this.updatedAt})';
 }
 
 
@@ -72,7 +79,7 @@ class _$MonthlySavingDtoCopyWithImpl<$Res>
 /// Create a copy of MonthlySavingDto
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? accountId = null,Object? year = null,Object? month = null,Object? goalAmount = null,Object? savedAmount = null,Object? openingBalance = null,Object? closingBalance = null,Object? achievementPercent = null,Object? isCompleted = null,Object? userId = null,Object? syncStatus = null,Object? updatedAt = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(MonthlySavingDto(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,accountId: null == accountId ? _self.accountId : accountId // ignore: cast_nullable_to_non_nullable
 as String,year: null == year ? _self.year : year // ignore: cast_nullable_to_non_nullable
@@ -250,23 +257,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'MonthlySavingDto'))
     ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('accountId', accountId))..add(DiagnosticsProperty('year', year))..add(DiagnosticsProperty('month', month))..add(DiagnosticsProperty('goalAmount', goalAmount))..add(DiagnosticsProperty('savedAmount', savedAmount))..add(DiagnosticsProperty('openingBalance', openingBalance))..add(DiagnosticsProperty('closingBalance', closingBalance))..add(DiagnosticsProperty('achievementPercent', achievementPercent))..add(DiagnosticsProperty('isCompleted', isCompleted))..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('syncStatus', syncStatus))..add(DiagnosticsProperty('updatedAt', updatedAt));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _MonthlySavingDto&&(identical(other.id, id) || other.id == id)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.year, year) || other.year == year)&&(identical(other.month, month) || other.month == month)&&(identical(other.goalAmount, goalAmount) || other.goalAmount == goalAmount)&&(identical(other.savedAmount, savedAmount) || other.savedAmount == savedAmount)&&(identical(other.openingBalance, openingBalance) || other.openingBalance == openingBalance)&&(identical(other.closingBalance, closingBalance) || other.closingBalance == closingBalance)&&(identical(other.achievementPercent, achievementPercent) || other.achievementPercent == achievementPercent)&&(identical(other.isCompleted, isCompleted) || other.isCompleted == isCompleted)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.syncStatus, syncStatus) || other.syncStatus == syncStatus)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _MonthlySavingDto&&(identical(other.id, id) || other.id == id)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.year, year) || other.year == year)&&(identical(other.month, month) || other.month == month)&&(identical(other.goalAmount, goalAmount) || other.goalAmount == goalAmount)&&(identical(other.savedAmount, savedAmount) || other.savedAmount == savedAmount)&&(identical(other.openingBalance, openingBalance) || other.openingBalance == openingBalance)&&(identical(other.closingBalance, closingBalance) || other.closingBalance == closingBalance)&&(identical(other.achievementPercent, achievementPercent) || other.achievementPercent == achievementPercent)&&(identical(other.isCompleted, isCompleted) || other.isCompleted == isCompleted)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.syncStatus, syncStatus) || other.syncStatus == syncStatus)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,accountId,year,month,goalAmount,savedAmount,openingBalance,closingBalance,achievementPercent,isCompleted,userId,syncStatus,updatedAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,accountId,year,month,goalAmount,savedAmount,openingBalance,closingBalance,achievementPercent,isCompleted,userId,syncStatus,updatedAt);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'MonthlySavingDto(id: $id, accountId: $accountId, year: $year, month: $month, goalAmount: $goalAmount, savedAmount: $savedAmount, openingBalance: $openingBalance, closingBalance: $closingBalance, achievementPercent: $achievementPercent, isCompleted: $isCompleted, userId: $userId, syncStatus: $syncStatus, updatedAt: $updatedAt)';
+    return 'MonthlySavingDto(id: $id, accountId: $accountId, year: $year, month: $month, goalAmount: $goalAmount, savedAmount: $savedAmount, openingBalance: $openingBalance, closingBalance: $closingBalance, achievementPercent: $achievementPercent, isCompleted: $isCompleted, userId: $userId, syncStatus: $syncStatus, updatedAt: $updatedAt)';
 }
 
 

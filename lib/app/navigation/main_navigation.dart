@@ -1,7 +1,5 @@
 import 'dart:async';
 
-import 'package:animated_bottom_navigation_bar/animated_bottom_navigation_bar.dart';
-
 import '../../core.dart';
 import '../../features/auth/data/datasources/local/auth_local_datasource.dart';
 import '../../features/auth/presentation/bloc/auth_bloc.dart';
@@ -124,23 +122,23 @@ class _MainNavigationState extends State<MainNavigation> {
 
         floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
 
-        bottomNavigationBar: AnimatedBottomNavigationBar(
-          icons: _icons,
-          backgroundColor: Theme.of(context).colorScheme.surface,
-          activeIndex: widget.shell.currentIndex,
-          gapLocation: GapLocation.center,
-          notchSmoothness: NotchSmoothness.softEdge,
-          onTap: (index) {
-            _tabNavigationNotifier.setActiveIndex(index);
-            widget.shell.goBranch(
-              index,
-              initialLocation: index != widget.shell.currentIndex,
-            );
-          },
-          activeColor: Theme.of(context).colorScheme.primary,
-          inactiveColor: Theme.of(context).colorScheme.onSurfaceVariant,
-          iconSize: 24,
+        bottomNavigationBar: BottomAppBar(
+          shape: const CircularNotchedRectangle(),
+          notchMargin: 8,
           elevation: 8,
+          padding: EdgeInsets.zero,
+          child: SizedBox(
+            height: 62,
+            child: Row(
+              children: [
+                _navigationItem(context, 0),
+                _navigationItem(context, 1),
+                const SizedBox(width: 64),
+                _navigationItem(context, 2),
+                _navigationItem(context, 3),
+              ],
+            ),
+          ),
         ),
       ),
     );
@@ -152,4 +150,34 @@ class _MainNavigationState extends State<MainNavigation> {
     Icons.people_rounded,
     Icons.person_rounded,
   ];
+
+  static const _labels = ['Home', 'Activity', 'Partners', 'Profile'];
+
+  Widget _navigationItem(BuildContext context, int index) {
+    final selected = widget.shell.currentIndex == index;
+    return Expanded(
+      child: Semantics(
+        button: true,
+        selected: selected,
+        label: _labels[index],
+        child: IconButton(
+          tooltip: _labels[index],
+          onPressed: () {
+            _tabNavigationNotifier.setActiveIndex(index);
+            widget.shell.goBranch(
+              index,
+              initialLocation: index != widget.shell.currentIndex,
+            );
+          },
+          icon: Icon(
+            _icons[index],
+            size: 24,
+            color: selected
+                ? Theme.of(context).colorScheme.primary
+                : Theme.of(context).colorScheme.onSurfaceVariant,
+          ),
+        ),
+      ),
+    );
+  }
 }

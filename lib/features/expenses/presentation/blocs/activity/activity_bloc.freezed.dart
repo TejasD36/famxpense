@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'activity_bloc.dart';
@@ -9,6 +9,7 @@ part of 'activity_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -24,23 +25,29 @@ $ActivityEventCopyWith<ActivityEvent> get copyWith => _$ActivityEventCopyWithImp
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as ActivityEvent;
   properties
     ..add(DiagnosticsProperty('type', 'ActivityEvent'))
-    ..add(DiagnosticsProperty('month', month))..add(DiagnosticsProperty('rangeStart', rangeStart))..add(DiagnosticsProperty('rangeEnd', rangeEnd));
+    ..add(DiagnosticsProperty('month', _this.month))..add(DiagnosticsProperty('rangeStart', _this.rangeStart))..add(DiagnosticsProperty('rangeEnd', _this.rangeEnd));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityEvent&&(identical(other.month, month) || other.month == month)&&(identical(other.rangeStart, rangeStart) || other.rangeStart == rangeStart)&&(identical(other.rangeEnd, rangeEnd) || other.rangeEnd == rangeEnd));
+  final _this = this as ActivityEvent;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityEvent&&(identical(other.month, _this.month) || other.month == _this.month)&&(identical(other.rangeStart, _this.rangeStart) || other.rangeStart == _this.rangeStart)&&(identical(other.rangeEnd, _this.rangeEnd) || other.rangeEnd == _this.rangeEnd));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,month,rangeStart,rangeEnd);
+int get hashCode {
+  final _this = this as ActivityEvent;
+  return Object.hash(runtimeType,_this.month,_this.rangeStart,_this.rangeEnd);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityEvent(month: $month, rangeStart: $rangeStart, rangeEnd: $rangeEnd)';
+  final _this = this as ActivityEvent;
+  return 'ActivityEvent(month: ${_this.month}, rangeStart: ${_this.rangeStart}, rangeEnd: ${_this.rangeEnd})';
 }
 
 
@@ -69,7 +76,7 @@ class _$ActivityEventCopyWithImpl<$Res>
 /// Create a copy of ActivityEvent
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? month = freezed,Object? rangeStart = freezed,Object? rangeEnd = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ActivityEvent.loadExpenses(
 month: freezed == month ? _self.month : month // ignore: cast_nullable_to_non_nullable
 as DateTime?,rangeStart: freezed == rangeStart ? _self.rangeStart : rangeStart // ignore: cast_nullable_to_non_nullable
 as DateTime?,rangeEnd: freezed == rangeEnd ? _self.rangeEnd : rangeEnd // ignore: cast_nullable_to_non_nullable
@@ -224,23 +231,25 @@ $LoadExpensesEventCopyWith<LoadExpensesEvent> get copyWith => _$LoadExpensesEven
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ActivityEvent.loadExpenses'))
     ..add(DiagnosticsProperty('month', month))..add(DiagnosticsProperty('rangeStart', rangeStart))..add(DiagnosticsProperty('rangeEnd', rangeEnd));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadExpensesEvent&&(identical(other.month, month) || other.month == month)&&(identical(other.rangeStart, rangeStart) || other.rangeStart == rangeStart)&&(identical(other.rangeEnd, rangeEnd) || other.rangeEnd == rangeEnd));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadExpensesEvent&&(identical(other.month, month) || other.month == month)&&(identical(other.rangeStart, rangeStart) || other.rangeStart == rangeStart)&&(identical(other.rangeEnd, rangeEnd) || other.rangeEnd == rangeEnd));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,month,rangeStart,rangeEnd);
+int get hashCode {
+    return Object.hash(runtimeType,month,rangeStart,rangeEnd);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityEvent.loadExpenses(month: $month, rangeStart: $rangeStart, rangeEnd: $rangeEnd)';
+    return 'ActivityEvent.loadExpenses(month: $month, rangeStart: $rangeStart, rangeEnd: $rangeEnd)';
 }
 
 
@@ -288,14 +297,14 @@ mixin _$ActivityState implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ActivityState'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityState);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityState);
 }
 
 
@@ -304,7 +313,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityState()';
+    return 'ActivityState()';
 }
 
 
@@ -477,14 +486,14 @@ class ActivityInitial with DiagnosticableTreeMixin implements ActivityState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ActivityState.initial'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityInitial);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityInitial);
 }
 
 
@@ -493,7 +502,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityState.initial()';
+    return 'ActivityState.initial()';
 }
 
 
@@ -515,14 +524,14 @@ class ActivityLoading with DiagnosticableTreeMixin implements ActivityState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ActivityState.loading'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityLoading);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityLoading);
 }
 
 
@@ -531,7 +540,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityState.loading()';
+    return 'ActivityState.loading()';
 }
 
 
@@ -544,7 +553,7 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 
 class ActivityLoaded with DiagnosticableTreeMixin implements ActivityState {
-  const ActivityLoaded(final  List<ActivityItem> items): _items = items;
+  const ActivityLoaded( List<ActivityItem> items): _items = items;
   
 
  final  List<ActivityItem> _items;
@@ -564,23 +573,25 @@ $ActivityLoadedCopyWith<ActivityLoaded> get copyWith => _$ActivityLoadedCopyWith
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ActivityState.loaded'))
     ..add(DiagnosticsProperty('items', items));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityLoaded&&const DeepCollectionEquality().equals(other._items, _items));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityLoaded&&const DeepCollectionEquality().equals(other.items, _items));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_items));
+int get hashCode {
+    return Object.hash(runtimeType,const DeepCollectionEquality().hash(_items));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityState.loaded(items: $items)';
+    return 'ActivityState.loaded(items: $items)';
 }
 
 
@@ -631,14 +642,14 @@ class ActivityEmpty with DiagnosticableTreeMixin implements ActivityState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ActivityState.empty'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityEmpty);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityEmpty);
 }
 
 
@@ -647,7 +658,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityState.empty()';
+    return 'ActivityState.empty()';
 }
 
 
@@ -674,23 +685,25 @@ $ActivityErrorCopyWith<ActivityError> get copyWith => _$ActivityErrorCopyWithImp
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ActivityState.error'))
     ..add(DiagnosticsProperty('message', message));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityError&&(identical(other.message, message) || other.message == message));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is ActivityError&&(identical(other.message, message) || other.message == message));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,message);
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ActivityState.error(message: $message)';
+    return 'ActivityState.error(message: $message)';
 }
 
 

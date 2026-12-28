@@ -90,6 +90,8 @@ import '../../shared/data/datasources/local/user_local_datasource_impl.dart';
 import '../../shared/data/datasources/remote/user_remote_datasource_impl.dart';
 import '../../shared/data/repositories/user_repository_impl.dart';
 import '../../shared/domain/repositories/user_repository.dart';
+import '../services/storage/supabase_storage_service.dart';
+import '../services/image_picker/image_picker_service.dart';
 
 final sl = GetIt.instance;
 
@@ -99,6 +101,8 @@ Future<void> initDependencies() async {
   sl.registerLazySingleton(() => FirebaseAuth.instance);
 
   sl.registerLazySingleton(() => FirebaseFirestore.instance);
+  sl.registerLazySingleton(() => SupabaseStorageService());
+  sl.registerLazySingleton(() => ImagePickerService());
 
   /// CUBITS
 
@@ -341,7 +345,7 @@ Future<void> initDependencies() async {
   );
   sl.registerLazySingleton(() => NotificationService(sl(), sl()));
   sl.registerLazySingleton(() => RealtimeNotificationService(sl(), sl()));
-  sl.registerFactory(() => NotificationBloc(datasource: sl()));
+  sl.registerFactory(() => NotificationBloc(datasource: sl(), remote: sl()));
 
   sl.registerLazySingleton(
     () => ReportingLedgerService(

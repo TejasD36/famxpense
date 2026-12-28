@@ -16,17 +16,17 @@ class RealtimeNotificationService {
     _subscription = _remote.streamNotifications(userId: userId).listen((
       notifications,
     ) async {
-      final localIds = (await _local.getNotifications())
-          .map((n) => n.id)
-          .toSet();
-      var hasNew = false;
+      final localItems = await _local.getNotifications();
+      final localById = {for (final item in localItems) item.id: item};
+      var hasChanges = false;
       for (final n in notifications) {
-        if (!localIds.contains(n.id)) {
+        final current = localById[n.id];
+        if (current == null || (n.isRead && !current.isRead)) {
           await _local.saveNotification(n);
-          hasNew = true;
+          hasChanges = true;
         }
       }
-      if (hasNew) {
+      if (hasChanges) {
         sl<RefreshNotifier>().notifyDataChanged();
       }
     });

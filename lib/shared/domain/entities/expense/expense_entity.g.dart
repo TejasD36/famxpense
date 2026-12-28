@@ -31,6 +31,7 @@ _ExpenseEntity _$ExpenseEntityFromJson(Map<String, dynamic> json) =>
       category: json['category'] as String?,
       latitude: (json['latitude'] as num?)?.toDouble(),
       longitude: (json['longitude'] as num?)?.toDouble(),
+      receiptImageUrl: json['receiptImageUrl'] as String?,
     );
 
 Map<String, dynamic> _$ExpenseEntityToJson(_ExpenseEntity instance) =>
@@ -54,6 +55,7 @@ Map<String, dynamic> _$ExpenseEntityToJson(_ExpenseEntity instance) =>
       'category': instance.category,
       'latitude': instance.latitude,
       'longitude': instance.longitude,
+      'receiptImageUrl': instance.receiptImageUrl,
     };
 
 const _$ExpenseTypeEnumMap = {

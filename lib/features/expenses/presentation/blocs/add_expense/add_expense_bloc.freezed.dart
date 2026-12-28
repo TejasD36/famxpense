@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'add_expense_bloc.dart';
@@ -9,6 +9,7 @@ part of 'add_expense_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -19,14 +20,14 @@ mixin _$AddExpenseEvent implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseEvent'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseEvent);
 }
 
 
@@ -35,7 +36,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseEvent()';
+    return 'AddExpenseEvent()';
 }
 
 
@@ -201,23 +202,25 @@ $SubmitExpenseEventCopyWith<SubmitExpenseEvent> get copyWith => _$SubmitExpenseE
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseEvent.submit'))
     ..add(DiagnosticsProperty('expense', expense));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SubmitExpenseEvent&&(identical(other.expense, expense) || other.expense == expense));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is SubmitExpenseEvent&&(identical(other.expense, expense) || other.expense == expense));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,expense);
+int get hashCode {
+    return Object.hash(runtimeType,expense);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseEvent.submit(expense: $expense)';
+    return 'AddExpenseEvent.submit(expense: $expense)';
 }
 
 
@@ -283,23 +286,25 @@ $UpdateExpenseEventCopyWith<UpdateExpenseEvent> get copyWith => _$UpdateExpenseE
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseEvent.update'))
     ..add(DiagnosticsProperty('original', original))..add(DiagnosticsProperty('edited', edited));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateExpenseEvent&&(identical(other.original, original) || other.original == original)&&(identical(other.edited, edited) || other.edited == edited));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is UpdateExpenseEvent&&(identical(other.original, original) || other.original == original)&&(identical(other.edited, edited) || other.edited == edited));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,original,edited);
+int get hashCode {
+    return Object.hash(runtimeType,original,edited);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseEvent.update(original: $original, edited: $edited)';
+    return 'AddExpenseEvent.update(original: $original, edited: $edited)';
 }
 
 
@@ -374,23 +379,25 @@ $DeleteExpenseEventCopyWith<DeleteExpenseEvent> get copyWith => _$DeleteExpenseE
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseEvent.delete'))
     ..add(DiagnosticsProperty('expense', expense));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DeleteExpenseEvent&&(identical(other.expense, expense) || other.expense == expense));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is DeleteExpenseEvent&&(identical(other.expense, expense) || other.expense == expense));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,expense);
+int get hashCode {
+    return Object.hash(runtimeType,expense);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseEvent.delete(expense: $expense)';
+    return 'AddExpenseEvent.delete(expense: $expense)';
 }
 
 
@@ -445,14 +452,14 @@ mixin _$AddExpenseState implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseState'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseState);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseState);
 }
 
 
@@ -461,7 +468,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseState()';
+    return 'AddExpenseState()';
 }
 
 
@@ -628,14 +635,14 @@ class AddExpenseInitial with DiagnosticableTreeMixin implements AddExpenseState 
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseState.initial'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseInitial);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseInitial);
 }
 
 
@@ -644,7 +651,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseState.initial()';
+    return 'AddExpenseState.initial()';
 }
 
 
@@ -666,14 +673,14 @@ class AddExpenseLoading with DiagnosticableTreeMixin implements AddExpenseState 
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseState.loading'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseLoading);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseLoading);
 }
 
 
@@ -682,7 +689,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseState.loading()';
+    return 'AddExpenseState.loading()';
 }
 
 
@@ -704,14 +711,14 @@ class AddExpenseSuccess with DiagnosticableTreeMixin implements AddExpenseState 
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseState.success'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseSuccess);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseSuccess);
 }
 
 
@@ -720,7 +727,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseState.success()';
+    return 'AddExpenseState.success()';
 }
 
 
@@ -747,23 +754,25 @@ $AddExpenseErrorCopyWith<AddExpenseError> get copyWith => _$AddExpenseErrorCopyW
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AddExpenseState.error'))
     ..add(DiagnosticsProperty('message', message));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseError&&(identical(other.message, message) || other.message == message));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is AddExpenseError&&(identical(other.message, message) || other.message == message));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,message);
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AddExpenseState.error(message: $message)';
+    return 'AddExpenseState.error(message: $message)';
 }
 
 

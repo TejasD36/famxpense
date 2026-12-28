@@ -216,9 +216,13 @@ class AccountRepositoryImpl implements AccountRepository {
 
     final resolvedMutationId = mutationId ?? const Uuid().v4();
     late bool requiresRemote;
+    double? previousBalance;
+    String? accountName;
     var updated = await _mutateLocal(() async {
       final dtos = await _localDatasource.getAccounts();
       final account = dtos.firstWhere((a) => a.id == accountId);
+      previousBalance = account.currentBalance;
+      accountName = account.accountName;
       if (account.isDeleted) {
         throw StateError('Cannot adjust an account queued for deletion');
       }
@@ -305,6 +309,21 @@ class AccountRepositoryImpl implements AccountRepository {
       }
       AppLogger.warning('Account balance adjustment queued for sync');
       AppLogger.error('Account balance adjustment remote error', e, stackTrace);
+    }
+
+    if (delta < 0 &&
+        previousBalance != null &&
+        previousBalance! > 1000 &&
+        updated.currentBalance <= 1000) {
+      unawaited(
+        sl<NotificationService>().notifyLowBalance(
+          userId: updated.userId,
+          accountId: updated.id,
+          accountName: accountName ?? updated.accountName,
+          balance: updated.currentBalance,
+          mutationId: resolvedMutationId,
+        ),
+      );
     }
 
     return updated.toEntity();
@@ -403,6 +422,17 @@ class AccountRepositoryImpl implements AccountRepository {
         updatedAt: updatedAt,
       );
       await _localDatasource.saveAccounts([updatedFrom, updatedTo]);
+      if (from.currentBalance > 1000 && updatedFrom.currentBalance <= 1000) {
+        unawaited(
+          sl<NotificationService>().notifyLowBalance(
+            userId: userId,
+            accountId: from.id,
+            accountName: from.accountName,
+            balance: updatedFrom.currentBalance,
+            mutationId: fromMutationId,
+          ),
+        );
+      }
       return (from: updatedFrom, to: updatedTo);
     });
 

@@ -20,6 +20,27 @@ class _ActivityScreenState extends State<ActivityScreen> {
   DateTimeRange? _dateRange;
   int _activeTabIndex = 1;
   bool _detailSheetOpen = false;
+  String? _appliedNotificationFilter;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final uri = GoRouterState.of(context).uri;
+    final dateText = uri.queryParameters['date'];
+    if (dateText == null || dateText == _appliedNotificationFilter) return;
+    final date = DateTime.tryParse(dateText);
+    if (date == null) return;
+    _appliedNotificationFilter = dateText;
+    _filter = _ActivityFilter.expenses;
+    _expenseTypeFilter = switch (uri.queryParameters['type']) {
+      'personal' => _ExpenseTypeFilter.personal,
+      'shared' => _ExpenseTypeFilter.shared,
+      _ => _ExpenseTypeFilter.all,
+    };
+    _dateRange = DateTimeRange(start: DateTime(date.year, date.month, date.day), end: DateTime(date.year, date.month, date.day, 23, 59, 59));
+    _selectedMonth = DateTime(date.year, date.month);
+    WidgetsBinding.instance.addPostFrameCallback((_) { if (mounted) _load(); });
+  }
 
   @override
   void initState() {

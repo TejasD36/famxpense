@@ -152,6 +152,15 @@ class _TransactionDetailSheetState extends State<TransactionDetailSheet> {
               ),
             ),
             const SizedBox(height: 12),
+            if (expense.receiptImageUrl != null) ...[
+              Card(elevation: 0, margin: EdgeInsets.zero, clipBehavior: Clip.antiAlias,
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Padding(padding: const EdgeInsets.fromLTRB(14, 12, 14, 8), child: Text('Receipt', style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w700))),
+                  Image.network(expense.receiptImageUrl!, width: double.infinity, fit: BoxFit.cover,
+                    errorBuilder: (_, _, _) => const Padding(padding: EdgeInsets.all(16), child: Text('Receipt image unavailable'))),
+                ])),
+              const SizedBox(height: 12),
+            ],
             _participantsSection(context, expense, userId),
             if (expense.latitude != null && expense.longitude != null) ...[
               const SizedBox(height: 12),

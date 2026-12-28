@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'expense_participant_entity.dart';
@@ -9,6 +9,7 @@ part of 'expense_participant_entity.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,29 @@ $ExpenseParticipantEntityCopyWith<ExpenseParticipantEntity> get copyWith => _$Ex
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as ExpenseParticipantEntity;
   properties
     ..add(DiagnosticsProperty('type', 'ExpenseParticipantEntity'))
-    ..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('amount', amount))..add(DiagnosticsProperty('isSettled', isSettled))..add(DiagnosticsProperty('settledAt', settledAt));
+    ..add(DiagnosticsProperty('userId', _this.userId))..add(DiagnosticsProperty('amount', _this.amount))..add(DiagnosticsProperty('isSettled', _this.isSettled))..add(DiagnosticsProperty('settledAt', _this.settledAt));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExpenseParticipantEntity&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.isSettled, isSettled) || other.isSettled == isSettled)&&(identical(other.settledAt, settledAt) || other.settledAt == settledAt));
+  final _this = this as ExpenseParticipantEntity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ExpenseParticipantEntity&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.amount, _this.amount) || other.amount == _this.amount)&&(identical(other.isSettled, _this.isSettled) || other.isSettled == _this.isSettled)&&(identical(other.settledAt, _this.settledAt) || other.settledAt == _this.settledAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,amount,isSettled,settledAt);
+int get hashCode {
+  final _this = this as ExpenseParticipantEntity;
+  return Object.hash(runtimeType,_this.userId,_this.amount,_this.isSettled,_this.settledAt);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ExpenseParticipantEntity(userId: $userId, amount: $amount, isSettled: $isSettled, settledAt: $settledAt)';
+  final _this = this as ExpenseParticipantEntity;
+  return 'ExpenseParticipantEntity(userId: ${_this.userId}, amount: ${_this.amount}, isSettled: ${_this.isSettled}, settledAt: ${_this.settledAt})';
 }
 
 
@@ -72,7 +79,7 @@ class _$ExpenseParticipantEntityCopyWithImpl<$Res>
 /// Create a copy of ExpenseParticipantEntity
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? amount = null,Object? isSettled = null,Object? settledAt = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(ExpenseParticipantEntity(
 userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,amount: null == amount ? _self.amount : amount // ignore: cast_nullable_to_non_nullable
 as double,isSettled: null == isSettled ? _self.isSettled : isSettled // ignore: cast_nullable_to_non_nullable
@@ -232,23 +239,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'ExpenseParticipantEntity'))
     ..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('amount', amount))..add(DiagnosticsProperty('isSettled', isSettled))..add(DiagnosticsProperty('settledAt', settledAt));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExpenseParticipantEntity&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.isSettled, isSettled) || other.isSettled == isSettled)&&(identical(other.settledAt, settledAt) || other.settledAt == settledAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ExpenseParticipantEntity&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.isSettled, isSettled) || other.isSettled == isSettled)&&(identical(other.settledAt, settledAt) || other.settledAt == settledAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,amount,isSettled,settledAt);
+int get hashCode {
+    return Object.hash(runtimeType,userId,amount,isSettled,settledAt);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'ExpenseParticipantEntity(userId: $userId, amount: $amount, isSettled: $isSettled, settledAt: $settledAt)';
+    return 'ExpenseParticipantEntity(userId: $userId, amount: $amount, isSettled: $isSettled, settledAt: $settledAt)';
 }
 
 

@@ -1364,27 +1364,40 @@ class SyncService {
     try {
       var hadFailures = false;
 
-      /// Upload local notifications (only own notifications — others fail the update rule)
+      /// Merge remote read state first so another device's read action wins.
       final local = await _notificationLocal.getNotifications();
-      for (final n in local) {
-        if (n.userId != userId) continue;
-        try {
-          await _notificationRemote.uploadNotification(n);
-        } catch (e, stackTrace) {
-          hadFailures = true;
-          AppLogger.warning('Failed uploading notification: ${n.id}');
-          AppLogger.error('Notification upload error', e, stackTrace);
-        }
-      }
-
-      /// Fetch remote notifications and merge
       final remote = await _notificationRemote.fetchNotifications(
         userId: userId,
       );
-      final localIds = local.map((n) => n.id).toSet();
+      final localById = {for (final item in local) item.id: item};
       for (final n in remote) {
-        if (!localIds.contains(n.id)) {
+        final existing = localById[n.id];
+        if (existing == null || (n.isRead && !existing.isRead)) {
           await _notificationLocal.saveNotification(n);
+        }
+      }
+
+      /// Retry only notifications created locally whose first upload failed.
+      final pending = (await _notificationLocal.getNotifications())
+          .where(
+            (notification) =>
+                notification.userId == userId && notification.needsUpload,
+          )
+          .toList();
+      for (final candidate in pending) {
+        final stillPending = (await _notificationLocal.getNotifications())
+            .where((notification) => notification.id == candidate.id)
+            .firstOrNull;
+        if (stillPending == null || !stillPending.needsUpload) continue;
+        try {
+          await _notificationRemote.uploadNotification(stillPending);
+          await _notificationLocal.markUploaded(stillPending.id);
+        } catch (e, stackTrace) {
+          hadFailures = true;
+          AppLogger.warning(
+            'Failed uploading notification: ${stillPending.id}',
+          );
+          AppLogger.error('Notification upload error', e, stackTrace);
         }
       }
 

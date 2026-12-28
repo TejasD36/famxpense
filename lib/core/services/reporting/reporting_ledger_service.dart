@@ -235,7 +235,12 @@ class ReportingLedgerService {
     for (final expense in expenses) {
       if (!period.contains(expense.expenseDate)) continue;
       final share = _currentUserShare(expense, userId);
-      if (share <= 0) continue;
+      final isParticipant = expense.expenseType == ExpenseType.personal
+          ? expense.paidByUserId == userId
+          : expense.participants.any(
+              (participant) => participant.userId == userId,
+            );
+      if (!isParticipant) continue;
       rows.add(
         ReportingLedgerRow(
           id: expense.id,

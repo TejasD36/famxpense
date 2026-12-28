@@ -9,9 +9,11 @@ class NotificationService {
   NotificationService(this._local, this._remote);
 
   Future<void> _saveAndUpload(NotificationDto notification) async {
-    await _local.saveNotification(notification);
+    final pendingNotification = notification.copyWith(needsUpload: true);
+    await _local.saveNotification(pendingNotification);
     try {
-      await _remote.uploadNotification(notification);
+      await _remote.uploadNotification(pendingNotification);
+      await _local.markUploaded(notification.id);
     } catch (_) {
       // Firestore upload is best-effort; notification is already saved locally
     }
@@ -94,5 +96,28 @@ class NotificationService {
       createdAt: DateTime.now(),
     );
     await _saveAndUpload(notification);
+  }
+
+  Future<void> notifyLowBalance({
+    required String userId,
+    required String accountId,
+    required String accountName,
+    required double balance,
+    required String mutationId,
+  }) async {
+    final id = 'low-balance-$accountId-$mutationId';
+    if ((await _local.getNotifications()).any((item) => item.id == id)) return;
+    await _saveAndUpload(
+      NotificationDto(
+        id: id,
+        userId: userId,
+        type: NotificationType.lowBalance,
+        title: 'Low balance warning',
+        message:
+            '$accountName has ${formatIndianRupee(balance)} remaining. Add a deposit to keep using this account.',
+        relatedId: accountId,
+        createdAt: DateTime.now().toUtc(),
+      ),
+    );
   }
 }

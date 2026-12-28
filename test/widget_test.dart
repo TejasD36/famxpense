@@ -1,13 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   testWidgets('MaterialApp smoke test', (WidgetTester tester) async {
     await tester.pumpWidget(
       MaterialApp(
-        home: const Scaffold(
-          body: Center(child: Text('Hello')),
-        ),
+        home: const Scaffold(body: Center(child: Text('Hello'))),
       ),
     );
 

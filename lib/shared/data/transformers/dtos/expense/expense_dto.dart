@@ -26,6 +26,7 @@ sealed class ExpenseDto with _$ExpenseDto {
     @HiveField(16) String? category,
     @HiveField(17) double? latitude,
     @HiveField(18) double? longitude,
+    @HiveField(19) String? receiptImageUrl,
   }) = _ExpenseDto;
 
   factory ExpenseDto.fromJson(Map<String, dynamic> json) =>

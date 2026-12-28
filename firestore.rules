@@ -2,7 +2,7 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function isWholeRupee(value) {
-      return value is int;
+      return value is number && value == int(value);
     }
 
     function isParticipant(data) {
@@ -192,7 +192,8 @@ service cloud.firestore {
         && resource.data.userId == request.auth.uid;
       allow create: if request.auth != null;
       allow update: if request.auth.uid == resource.data.userId;
-      allow delete: if false;
+      allow delete: if request.auth != null
+        && resource.data.userId == request.auth.uid;
     }
 
     // Transfers: read/write own only (fromUserId)

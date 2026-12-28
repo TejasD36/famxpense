@@ -3,6 +3,20 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
+  test('whole rupee validation accepts integral Firestore numbers', () {
+    final rules = File('firestore.rules').readAsStringSync();
+    final start = rules.indexOf('function isWholeRupee(value)');
+    expect(start, isNonNegative);
+    final nextFunction = rules.indexOf('\n    function ', start + 1);
+    final block = rules.substring(
+      start,
+      nextFunction == -1 ? rules.length : nextFunction,
+    );
+
+    expect(block, contains('value is number'));
+    expect(block, contains('value == int(value)'));
+  });
+
   test(
     'mutation rules permit first-write transaction reads without listing',
     () {

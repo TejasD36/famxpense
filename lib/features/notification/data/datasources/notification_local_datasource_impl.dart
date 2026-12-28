@@ -28,4 +28,32 @@ class NotificationLocalDatasourceImpl extends BaseHiveService<NotificationDto>
   Future<void> deleteNotification(String notificationId) async {
     await delete(notificationId);
   }
+
+  @override
+  Future<void> markAllAsRead({required String userId}) async {
+    for (final notification in await getNotifications()) {
+      if (notification.userId == userId && !notification.isRead) {
+        await markAsRead(notification.id);
+      }
+    }
+  }
+
+  @override
+  Future<void> deleteAll({required String userId}) async {
+    for (final notification in await getNotifications()) {
+      if (notification.userId == userId) {
+        await deleteNotification(notification.id);
+      }
+    }
+  }
+
+  @override
+  Future<void> markUploaded(String notificationId) async {
+    final notification = get(notificationId);
+    if (notification == null || !notification.needsUpload) return;
+    await put(
+      key: notificationId,
+      value: notification.copyWith(needsUpload: false),
+    );
+  }
 }

@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'home_bloc.dart';
@@ -9,6 +9,7 @@ part of 'home_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -19,14 +20,14 @@ mixin _$HomeEvent implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeEvent'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeEvent);
 }
 
 
@@ -35,7 +36,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeEvent()';
+    return 'HomeEvent()';
 }
 
 
@@ -184,14 +185,14 @@ class LoadDashboardEvent with DiagnosticableTreeMixin implements HomeEvent {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeEvent.loadDashboard'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadDashboardEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is LoadDashboardEvent);
 }
 
 
@@ -200,7 +201,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeEvent.loadDashboard()';
+    return 'HomeEvent.loadDashboard()';
 }
 
 
@@ -217,14 +218,14 @@ mixin _$HomeState implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeState'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeState);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeState);
 }
 
 
@@ -233,7 +234,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeState()';
+    return 'HomeState()';
 }
 
 
@@ -406,14 +407,14 @@ class HomeInitial with DiagnosticableTreeMixin implements HomeState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeState.initial'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeInitial);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeInitial);
 }
 
 
@@ -422,7 +423,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeState.initial()';
+    return 'HomeState.initial()';
 }
 
 
@@ -444,14 +445,14 @@ class HomeLoading with DiagnosticableTreeMixin implements HomeState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeState.loading'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeLoading);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeLoading);
 }
 
 
@@ -460,7 +461,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeState.loading()';
+    return 'HomeState.loading()';
 }
 
 
@@ -473,7 +474,7 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 
 class HomeLoaded with DiagnosticableTreeMixin implements HomeState {
-  const HomeLoaded({required this.totalSpend, required this.personalSpend, required this.sharedSpend, required this.pendingSyncCount, required final  List<ExpenseEntity> recentExpenses, final  List<DebtLedgerEntity> debts = const [], final  Map<String, String> accountNames = const {}, final  List<SettlementEntity> incomingPendingSettlements = const [], final  List<SettlementEntity> outgoingPendingSettlements = const [], final  Map<String, double> categoryTotals = const {}}): _recentExpenses = recentExpenses,_debts = debts,_accountNames = accountNames,_incomingPendingSettlements = incomingPendingSettlements,_outgoingPendingSettlements = outgoingPendingSettlements,_categoryTotals = categoryTotals;
+  const HomeLoaded({required this.totalSpend, required this.personalSpend, required this.sharedSpend, required this.pendingSyncCount, required  List<ExpenseEntity> recentExpenses,  List<DebtLedgerEntity> debts = const [],  Map<String, String> accountNames = const {},  List<SettlementEntity> incomingPendingSettlements = const [],  List<SettlementEntity> outgoingPendingSettlements = const [],  Map<String, double> categoryTotals = const {}}): _recentExpenses = recentExpenses,_debts = debts,_accountNames = accountNames,_incomingPendingSettlements = incomingPendingSettlements,_outgoingPendingSettlements = outgoingPendingSettlements,_categoryTotals = categoryTotals;
   
 
  final  double totalSpend;
@@ -532,23 +533,25 @@ $HomeLoadedCopyWith<HomeLoaded> get copyWith => _$HomeLoadedCopyWithImpl<HomeLoa
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeState.loaded'))
     ..add(DiagnosticsProperty('totalSpend', totalSpend))..add(DiagnosticsProperty('personalSpend', personalSpend))..add(DiagnosticsProperty('sharedSpend', sharedSpend))..add(DiagnosticsProperty('pendingSyncCount', pendingSyncCount))..add(DiagnosticsProperty('recentExpenses', recentExpenses))..add(DiagnosticsProperty('debts', debts))..add(DiagnosticsProperty('accountNames', accountNames))..add(DiagnosticsProperty('incomingPendingSettlements', incomingPendingSettlements))..add(DiagnosticsProperty('outgoingPendingSettlements', outgoingPendingSettlements))..add(DiagnosticsProperty('categoryTotals', categoryTotals));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeLoaded&&(identical(other.totalSpend, totalSpend) || other.totalSpend == totalSpend)&&(identical(other.personalSpend, personalSpend) || other.personalSpend == personalSpend)&&(identical(other.sharedSpend, sharedSpend) || other.sharedSpend == sharedSpend)&&(identical(other.pendingSyncCount, pendingSyncCount) || other.pendingSyncCount == pendingSyncCount)&&const DeepCollectionEquality().equals(other._recentExpenses, _recentExpenses)&&const DeepCollectionEquality().equals(other._debts, _debts)&&const DeepCollectionEquality().equals(other._accountNames, _accountNames)&&const DeepCollectionEquality().equals(other._incomingPendingSettlements, _incomingPendingSettlements)&&const DeepCollectionEquality().equals(other._outgoingPendingSettlements, _outgoingPendingSettlements)&&const DeepCollectionEquality().equals(other._categoryTotals, _categoryTotals));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeLoaded&&(identical(other.totalSpend, totalSpend) || other.totalSpend == totalSpend)&&(identical(other.personalSpend, personalSpend) || other.personalSpend == personalSpend)&&(identical(other.sharedSpend, sharedSpend) || other.sharedSpend == sharedSpend)&&(identical(other.pendingSyncCount, pendingSyncCount) || other.pendingSyncCount == pendingSyncCount)&&const DeepCollectionEquality().equals(other.recentExpenses, _recentExpenses)&&const DeepCollectionEquality().equals(other.debts, _debts)&&const DeepCollectionEquality().equals(other.accountNames, _accountNames)&&const DeepCollectionEquality().equals(other.incomingPendingSettlements, _incomingPendingSettlements)&&const DeepCollectionEquality().equals(other.outgoingPendingSettlements, _outgoingPendingSettlements)&&const DeepCollectionEquality().equals(other.categoryTotals, _categoryTotals));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,totalSpend,personalSpend,sharedSpend,pendingSyncCount,const DeepCollectionEquality().hash(_recentExpenses),const DeepCollectionEquality().hash(_debts),const DeepCollectionEquality().hash(_accountNames),const DeepCollectionEquality().hash(_incomingPendingSettlements),const DeepCollectionEquality().hash(_outgoingPendingSettlements),const DeepCollectionEquality().hash(_categoryTotals));
+int get hashCode {
+    return Object.hash(runtimeType,totalSpend,personalSpend,sharedSpend,pendingSyncCount,const DeepCollectionEquality().hash(_recentExpenses),const DeepCollectionEquality().hash(_debts),const DeepCollectionEquality().hash(_accountNames),const DeepCollectionEquality().hash(_incomingPendingSettlements),const DeepCollectionEquality().hash(_outgoingPendingSettlements),const DeepCollectionEquality().hash(_categoryTotals));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeState.loaded(totalSpend: $totalSpend, personalSpend: $personalSpend, sharedSpend: $sharedSpend, pendingSyncCount: $pendingSyncCount, recentExpenses: $recentExpenses, debts: $debts, accountNames: $accountNames, incomingPendingSettlements: $incomingPendingSettlements, outgoingPendingSettlements: $outgoingPendingSettlements, categoryTotals: $categoryTotals)';
+    return 'HomeState.loaded(totalSpend: $totalSpend, personalSpend: $personalSpend, sharedSpend: $sharedSpend, pendingSyncCount: $pendingSyncCount, recentExpenses: $recentExpenses, debts: $debts, accountNames: $accountNames, incomingPendingSettlements: $incomingPendingSettlements, outgoingPendingSettlements: $outgoingPendingSettlements, categoryTotals: $categoryTotals)';
 }
 
 
@@ -608,14 +611,14 @@ class HomeEmpty with DiagnosticableTreeMixin implements HomeState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeState.empty'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeEmpty);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeEmpty);
 }
 
 
@@ -624,7 +627,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeState.empty()';
+    return 'HomeState.empty()';
 }
 
 
@@ -651,23 +654,25 @@ $HomeErrorCopyWith<HomeError> get copyWith => _$HomeErrorCopyWithImpl<HomeError>
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'HomeState.error'))
     ..add(DiagnosticsProperty('message', message));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeError&&(identical(other.message, message) || other.message == message));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is HomeError&&(identical(other.message, message) || other.message == message));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,message);
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'HomeState.error(message: $message)';
+    return 'HomeState.error(message: $message)';
 }
 
 

@@ -36,13 +36,14 @@ class ExpenseDtoAdapter extends TypeAdapter<ExpenseDto> {
       category: fields[16] as String?,
       latitude: (fields[17] as num?)?.toDouble(),
       longitude: (fields[18] as num?)?.toDouble(),
+      receiptImageUrl: fields[19] as String?,
     );
   }
 
   @override
   void write(BinaryWriter writer, ExpenseDto obj) {
     writer
-      ..writeByte(19)
+      ..writeByte(20)
       ..writeByte(0)
       ..write(obj.id)
       ..writeByte(1)
@@ -80,7 +81,9 @@ class ExpenseDtoAdapter extends TypeAdapter<ExpenseDto> {
       ..writeByte(17)
       ..write(obj.latitude)
       ..writeByte(18)
-      ..write(obj.longitude);
+      ..write(obj.longitude)
+      ..writeByte(19)
+      ..write(obj.receiptImageUrl);
   }
 
   @override
@@ -120,6 +123,7 @@ _ExpenseDto _$ExpenseDtoFromJson(Map<String, dynamic> json) => _ExpenseDto(
   category: json['category'] as String?,
   latitude: (json['latitude'] as num?)?.toDouble(),
   longitude: (json['longitude'] as num?)?.toDouble(),
+  receiptImageUrl: json['receiptImageUrl'] as String?,
 );
 
 Map<String, dynamic> _$ExpenseDtoToJson(_ExpenseDto instance) =>
@@ -143,6 +147,7 @@ Map<String, dynamic> _$ExpenseDtoToJson(_ExpenseDto instance) =>
       'category': instance.category,
       'latitude': instance.latitude,
       'longitude': instance.longitude,
+      'receiptImageUrl': instance.receiptImageUrl,
     };
 
 const _$ExpenseTypeEnumMap = {

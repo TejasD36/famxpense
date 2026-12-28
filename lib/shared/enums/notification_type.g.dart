@@ -23,6 +23,8 @@ class NotificationTypeAdapter extends TypeAdapter<NotificationType> {
         return NotificationType.settlementConfirmed;
       case 4:
         return NotificationType.settlementRejected;
+      case 5:
+        return NotificationType.lowBalance;
       default:
         return NotificationType.partnerRequest;
     }
@@ -41,6 +43,8 @@ class NotificationTypeAdapter extends TypeAdapter<NotificationType> {
         writer.writeByte(3);
       case NotificationType.settlementRejected:
         writer.writeByte(4);
+      case NotificationType.lowBalance:
+        writer.writeByte(5);
     }
   }
 

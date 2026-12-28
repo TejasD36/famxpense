@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'partner_bloc.dart';
@@ -9,6 +9,7 @@ part of 'partner_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 /// @nodoc
@@ -19,14 +20,14 @@ mixin _$PartnerEvent implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PartnerEvent);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is PartnerEvent);
 }
 
 
@@ -35,7 +36,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent()';
+    return 'PartnerEvent()';
 }
 
 
@@ -225,23 +226,25 @@ _$SearchUserCopyWith<_SearchUser> get copyWith => __$SearchUserCopyWithImpl<_Sea
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent.searchUser'))
     ..add(DiagnosticsProperty('query', query));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SearchUser&&(identical(other.query, query) || other.query == query));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SearchUser&&(identical(other.query, query) || other.query == query));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,query);
+int get hashCode {
+    return Object.hash(runtimeType,query);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent.searchUser(query: $query)';
+    return 'PartnerEvent.searchUser(query: $query)';
 }
 
 
@@ -297,23 +300,25 @@ _$SendRequestCopyWith<_SendRequest> get copyWith => __$SendRequestCopyWithImpl<_
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent.sendRequest'))
     ..add(DiagnosticsProperty('user', user));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SendRequest&&(identical(other.user, user) || other.user == user));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SendRequest&&(identical(other.user, user) || other.user == user));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,user);
+int get hashCode {
+    return Object.hash(runtimeType,user);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent.sendRequest(user: $user)';
+    return 'PartnerEvent.sendRequest(user: $user)';
 }
 
 
@@ -373,14 +378,14 @@ class _LoadPartners with DiagnosticableTreeMixin implements PartnerEvent {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent.loadPartners'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoadPartners);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _LoadPartners);
 }
 
 
@@ -389,7 +394,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent.loadPartners()';
+    return 'PartnerEvent.loadPartners()';
 }
 
 
@@ -416,23 +421,25 @@ _$AcceptRequestCopyWith<_AcceptRequest> get copyWith => __$AcceptRequestCopyWith
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent.acceptRequest'))
     ..add(DiagnosticsProperty('partnership', partnership));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AcceptRequest&&(identical(other.partnership, partnership) || other.partnership == partnership));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AcceptRequest&&(identical(other.partnership, partnership) || other.partnership == partnership));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,partnership);
+int get hashCode {
+    return Object.hash(runtimeType,partnership);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent.acceptRequest(partnership: $partnership)';
+    return 'PartnerEvent.acceptRequest(partnership: $partnership)';
 }
 
 
@@ -497,23 +504,25 @@ _$RejectRequestCopyWith<_RejectRequest> get copyWith => __$RejectRequestCopyWith
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent.rejectRequest'))
     ..add(DiagnosticsProperty('partnership', partnership));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RejectRequest&&(identical(other.partnership, partnership) || other.partnership == partnership));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RejectRequest&&(identical(other.partnership, partnership) || other.partnership == partnership));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,partnership);
+int get hashCode {
+    return Object.hash(runtimeType,partnership);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent.rejectRequest(partnership: $partnership)';
+    return 'PartnerEvent.rejectRequest(partnership: $partnership)';
 }
 
 
@@ -578,23 +587,25 @@ _$RemovePartnerCopyWith<_RemovePartner> get copyWith => __$RemovePartnerCopyWith
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent.removePartner'))
     ..add(DiagnosticsProperty('partnershipId', partnershipId));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RemovePartner&&(identical(other.partnershipId, partnershipId) || other.partnershipId == partnershipId));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _RemovePartner&&(identical(other.partnershipId, partnershipId) || other.partnershipId == partnershipId));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,partnershipId);
+int get hashCode {
+    return Object.hash(runtimeType,partnershipId);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent.removePartner(partnershipId: $partnershipId)';
+    return 'PartnerEvent.removePartner(partnershipId: $partnershipId)';
 }
 
 
@@ -645,14 +656,14 @@ class _ClearSearch with DiagnosticableTreeMixin implements PartnerEvent {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerEvent.clearSearch'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ClearSearch);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _ClearSearch);
 }
 
 
@@ -661,7 +672,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerEvent.clearSearch()';
+    return 'PartnerEvent.clearSearch()';
 }
 
 
@@ -678,14 +689,14 @@ mixin _$PartnerState implements DiagnosticableTreeMixin {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerState'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PartnerState);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is PartnerState);
 }
 
 
@@ -694,7 +705,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerState()';
+    return 'PartnerState()';
 }
 
 
@@ -861,14 +872,14 @@ class _Initial with DiagnosticableTreeMixin implements PartnerState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerState.initial'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Initial);
 }
 
 
@@ -877,7 +888,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerState.initial()';
+    return 'PartnerState.initial()';
 }
 
 
@@ -899,14 +910,14 @@ class _Loading with DiagnosticableTreeMixin implements PartnerState {
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerState.loading'))
     ;
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loading);
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loading);
 }
 
 
@@ -915,7 +926,7 @@ int get hashCode => runtimeType.hashCode;
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerState.loading()';
+    return 'PartnerState.loading()';
 }
 
 
@@ -928,7 +939,7 @@ String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
 
 
 class _Loaded with DiagnosticableTreeMixin implements PartnerState {
-  const _Loaded({this.searchedUser, final  List<PartnershipEntity> connectedPartners = const [], final  List<PartnershipEntity> incomingRequests = const [], final  List<PartnershipEntity> outgoingRequests = const []}): _connectedPartners = connectedPartners,_incomingRequests = incomingRequests,_outgoingRequests = outgoingRequests;
+  const _Loaded({this.searchedUser,  List<PartnershipEntity> connectedPartners = const [],  List<PartnershipEntity> incomingRequests = const [],  List<PartnershipEntity> outgoingRequests = const []}): _connectedPartners = connectedPartners,_incomingRequests = incomingRequests,_outgoingRequests = outgoingRequests;
   
 
 /// SEARCH RESULT
@@ -970,23 +981,25 @@ _$LoadedCopyWith<_Loaded> get copyWith => __$LoadedCopyWithImpl<_Loaded>(this, _
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerState.loaded'))
     ..add(DiagnosticsProperty('searchedUser', searchedUser))..add(DiagnosticsProperty('connectedPartners', connectedPartners))..add(DiagnosticsProperty('incomingRequests', incomingRequests))..add(DiagnosticsProperty('outgoingRequests', outgoingRequests));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loaded&&(identical(other.searchedUser, searchedUser) || other.searchedUser == searchedUser)&&const DeepCollectionEquality().equals(other._connectedPartners, _connectedPartners)&&const DeepCollectionEquality().equals(other._incomingRequests, _incomingRequests)&&const DeepCollectionEquality().equals(other._outgoingRequests, _outgoingRequests));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Loaded&&(identical(other.searchedUser, searchedUser) || other.searchedUser == searchedUser)&&const DeepCollectionEquality().equals(other.connectedPartners, _connectedPartners)&&const DeepCollectionEquality().equals(other.incomingRequests, _incomingRequests)&&const DeepCollectionEquality().equals(other.outgoingRequests, _outgoingRequests));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,searchedUser,const DeepCollectionEquality().hash(_connectedPartners),const DeepCollectionEquality().hash(_incomingRequests),const DeepCollectionEquality().hash(_outgoingRequests));
+int get hashCode {
+    return Object.hash(runtimeType,searchedUser,const DeepCollectionEquality().hash(_connectedPartners),const DeepCollectionEquality().hash(_incomingRequests),const DeepCollectionEquality().hash(_outgoingRequests));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerState.loaded(searchedUser: $searchedUser, connectedPartners: $connectedPartners, incomingRequests: $incomingRequests, outgoingRequests: $outgoingRequests)';
+    return 'PartnerState.loaded(searchedUser: $searchedUser, connectedPartners: $connectedPartners, incomingRequests: $incomingRequests, outgoingRequests: $outgoingRequests)';
 }
 
 
@@ -1057,23 +1070,25 @@ _$ErrorCopyWith<_Error> get copyWith => __$ErrorCopyWithImpl<_Error>(this, _$ide
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PartnerState.error'))
     ..add(DiagnosticsProperty('message', message));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Error&&(identical(other.message, message) || other.message == message));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Error&&(identical(other.message, message) || other.message == message));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,message);
+int get hashCode {
+    return Object.hash(runtimeType,message);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PartnerState.error(message: $message)';
+    return 'PartnerState.error(message: $message)';
 }
 
 

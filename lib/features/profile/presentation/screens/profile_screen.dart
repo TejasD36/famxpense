@@ -13,6 +13,8 @@ import '../../../debt_ledger/data/datasources/debt_ledger_local_datasource.dart'
 import '../../../notification/presentation/blocs/notification_bloc.dart';
 import '../../../savings/domain/repositories/savings_repository.dart';
 import '../../../settlement/data/datasources/settlement_local_datasource.dart';
+import '../../../../core/services/image_picker/image_picker_service.dart';
+import '../../../../core/services/storage/supabase_storage_service.dart';
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});
@@ -22,6 +24,104 @@ class ProfileScreen extends StatefulWidget {
 }
 
 class _ProfileScreenState extends State<ProfileScreen> {
+  String? _profileImageUrl;
+  bool _profileRecoveryChecked = false;
+  bool _uploadingProfileImage = false;
+
+  Future<void> _chooseProfilePicture(UserEntity user) async {
+    try {
+      final image = await sl<ImagePickerService>().pickAndPrepare(
+        context: context,
+        purpose: ImagePickPurpose.profile,
+      );
+      if (image == null || !mounted) return;
+      await _uploadProfilePicture(user, image);
+    } on ImageTooLargeException {
+      if (mounted) {
+        AppFlushbar.show(
+          context: context,
+          message: 'This image could not be compressed below 1 MB. Choose a smaller photo.',
+          type: AppFlushbarType.error,
+        );
+      }
+    } on ImagePickCancelledException {
+      return;
+    } catch (e) {
+      if (mounted) {
+        AppFlushbar.show(
+          context: context,
+          message: 'Could not open or prepare the profile photo: $e',
+          type: AppFlushbarType.error,
+        );
+      }
+    }
+  }
+
+  void _recoverLostProfilePicture(UserEntity user) {
+    if (_profileRecoveryChecked) return;
+    _profileRecoveryChecked = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      try {
+        final recovered = await sl<ImagePickerService>().takeRecoveredImage(
+          context: context,
+          purpose: ImagePickPurpose.profile,
+        );
+        if (recovered != null && mounted) {
+          await _uploadProfilePicture(user, recovered);
+        }
+      } catch (e) {
+        if (mounted) {
+          AppFlushbar.show(
+            context: context,
+            message: 'Could not recover the profile photo: $e',
+            type: AppFlushbarType.error,
+          );
+        }
+      }
+    });
+  }
+
+  Future<void> _uploadProfilePicture(
+    UserEntity user,
+    PreparedPickedImage image,
+  ) async {
+    if (_uploadingProfileImage) return;
+    setState(() => _uploadingProfileImage = true);
+    try {
+      final url = await sl<SupabaseStorageService>().upload(
+        bucket: SupabaseStorageService.profileBucket,
+        userId: user.id,
+        fileName: image.name,
+        bytes: image.bytes,
+        contentType: 'image/jpeg',
+      );
+      await FirebaseFirestore.instance.collection('users').doc(user.id).update({
+        'profileImageUrl': url,
+        'updatedAt': DateTime.now().toUtc().toIso8601String(),
+      });
+      final local = sl<UserLocalDatasource>().getUser(user.id);
+      if (local != null) {
+        await sl<UserLocalDatasource>().saveUser(
+          local.copyWith(
+            profileImageUrl: url,
+            updatedAt: DateTime.now().toUtc(),
+          ),
+        );
+      }
+      if (mounted) setState(() => _profileImageUrl = url);
+    } catch (e) {
+      if (mounted) {
+        AppFlushbar.show(
+          context: context,
+          message: 'Could not upload profile picture: $e',
+          type: AppFlushbarType.error,
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _uploadingProfileImage = false);
+    }
+  }
+
   @override
   void initState() {
     super.initState();
@@ -204,6 +304,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 },
 
                 authenticated: (user) {
+                  _recoverLostProfilePicture(user);
                   return RefreshIndicator(
                     onRefresh: () async {
                       final userId = sl<AuthLocalDatasource>().getUserId() ?? '';
@@ -222,13 +323,41 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           elevation: 0,
                           child: ListTile(
                             contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-                            leading: CircleAvatar(
-                              radius: 24,
-                              child: Text(
-                                user.name.substring(0, 1).toUpperCase(),
-                                style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
-                              ),
+                            leading: Stack(
+                              clipBehavior: Clip.none,
+                              children: [
+                                CircleAvatar(
+                                  radius: 24,
+                                  backgroundImage: (_profileImageUrl ?? user.profileImageUrl) == null ? null : NetworkImage(_profileImageUrl ?? user.profileImageUrl!),
+                                  child: (_profileImageUrl ?? user.profileImageUrl) != null ? null : Text(
+                                    user.name.substring(0, 1).toUpperCase(),
+                                    style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                                  ),
+                                ),
+                                Positioned(
+                                  right: -4,
+                                  bottom: -4,
+                                  child: CircleAvatar(
+                                    radius: 10,
+                                    backgroundColor: Theme.of(context).colorScheme.primary,
+                                    child: _uploadingProfileImage
+                                        ? const Padding(
+                                            padding: EdgeInsets.all(4),
+                                            child: CircularProgressIndicator(
+                                              strokeWidth: 1.5,
+                                              color: Colors.white,
+                                            ),
+                                          )
+                                        : const Icon(
+                                            Icons.camera_alt_rounded,
+                                            size: 11,
+                                            color: Colors.white,
+                                          ),
+                                  ),
+                                ),
+                              ],
                             ),
+                            onTap: _uploadingProfileImage ? null : () => _chooseProfilePicture(user),
                             title: Text(
                               user.name,
                               maxLines: 1,

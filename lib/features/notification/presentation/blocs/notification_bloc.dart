@@ -7,13 +7,19 @@ part 'notification_state.dart';
 
 class NotificationBloc extends Bloc<NotificationEvent, NotificationState> {
   final NotificationLocalDatasource _datasource;
+  final NotificationRemoteDatasource _remote;
 
-  NotificationBloc({required NotificationLocalDatasource datasource})
-    : _datasource = datasource,
-      super(const NotificationState.initial()) {
+  NotificationBloc({
+    required NotificationLocalDatasource datasource,
+    required NotificationRemoteDatasource remote,
+  }) : _datasource = datasource,
+       _remote = remote,
+       super(const NotificationState.initial()) {
     on<LoadNotificationsEvent>(_onLoad);
     on<MarkNotificationReadEvent>(_onMarkRead);
     on<DeleteNotificationEvent>(_onDelete);
+    on<MarkAllNotificationsReadEvent>(_onMarkAllRead);
+    on<DeleteAllNotificationsEvent>(_onDeleteAll);
   }
 
   Future<void> _onLoad(
@@ -40,7 +46,13 @@ class NotificationBloc extends Bloc<NotificationEvent, NotificationState> {
     MarkNotificationReadEvent event,
     Emitter<NotificationState> emit,
   ) async {
-    await _datasource.markAsRead(event.notificationId);
+    try {
+      await _remote.markAsRead(event.notificationId);
+      await _datasource.markAsRead(event.notificationId);
+    } catch (e) {
+      emit(NotificationState.error(e.toString()));
+      return;
+    }
     sl<RefreshNotifier>().notifyDataChanged();
     add(const LoadNotificationsEvent());
   }
@@ -49,8 +61,46 @@ class NotificationBloc extends Bloc<NotificationEvent, NotificationState> {
     DeleteNotificationEvent event,
     Emitter<NotificationState> emit,
   ) async {
-    await _datasource.deleteNotification(event.notificationId);
+    try {
+      await _remote.deleteNotification(event.notificationId);
+      await _datasource.deleteNotification(event.notificationId);
+    } catch (e) {
+      emit(NotificationState.error(e.toString()));
+      return;
+    }
     sl<RefreshNotifier>().notifyDataChanged();
     add(const LoadNotificationsEvent());
+  }
+
+  Future<void> _onMarkAllRead(
+    MarkAllNotificationsReadEvent event,
+    Emitter<NotificationState> emit,
+  ) async {
+    final userId = sl<AuthLocalDatasource>().getUserId() ?? '';
+    if (userId.isEmpty) return;
+    try {
+      await _remote.markAllAsRead(userId: userId);
+      await _datasource.markAllAsRead(userId: userId);
+      sl<RefreshNotifier>().notifyDataChanged();
+      add(const LoadNotificationsEvent());
+    } catch (e) {
+      emit(NotificationState.error(e.toString()));
+    }
+  }
+
+  Future<void> _onDeleteAll(
+    DeleteAllNotificationsEvent event,
+    Emitter<NotificationState> emit,
+  ) async {
+    final userId = sl<AuthLocalDatasource>().getUserId() ?? '';
+    if (userId.isEmpty) return;
+    try {
+      await _remote.deleteAll(userId: userId);
+      await _datasource.deleteAll(userId: userId);
+      sl<RefreshNotifier>().notifyDataChanged();
+      add(const LoadNotificationsEvent());
+    } catch (e) {
+      emit(NotificationState.error(e.toString()));
+    }
   }
 }

@@ -53,6 +53,10 @@
     <string>This app needs your location to tag expenses with where they were made.</string>
     <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
     <string>This app needs your location to tag expenses with where they were made.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>FamXpense uses the camera to take profile photos and expense receipts.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>FamXpense uses selected photos for your profile and expense receipts.</string>
     <key>UILaunchStoryboardName</key>
     <string>LaunchScreen</string>
     <key>UIMainStoryboardFile</key>

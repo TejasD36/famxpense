@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'settlement_entity.dart';
@@ -9,6 +9,7 @@ part of 'settlement_entity.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,29 @@ $SettlementEntityCopyWith<SettlementEntity> get copyWith => _$SettlementEntityCo
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as SettlementEntity;
   properties
     ..add(DiagnosticsProperty('type', 'SettlementEntity'))
-    ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('fromUserId', fromUserId))..add(DiagnosticsProperty('toUserId', toUserId))..add(DiagnosticsProperty('amount', amount))..add(DiagnosticsProperty('status', status))..add(DiagnosticsProperty('createdAt', createdAt))..add(DiagnosticsProperty('confirmedAt', confirmedAt))..add(DiagnosticsProperty('resolvedAt', resolvedAt))..add(DiagnosticsProperty('resolutionType', resolutionType))..add(DiagnosticsProperty('relatedExpenseIds', relatedExpenseIds))..add(DiagnosticsProperty('accountId', accountId))..add(DiagnosticsProperty('fromAccountId', fromAccountId))..add(DiagnosticsProperty('toAccountId', toAccountId))..add(DiagnosticsProperty('participantIds', participantIds));
+    ..add(DiagnosticsProperty('id', _this.id))..add(DiagnosticsProperty('fromUserId', _this.fromUserId))..add(DiagnosticsProperty('toUserId', _this.toUserId))..add(DiagnosticsProperty('amount', _this.amount))..add(DiagnosticsProperty('status', _this.status))..add(DiagnosticsProperty('createdAt', _this.createdAt))..add(DiagnosticsProperty('confirmedAt', _this.confirmedAt))..add(DiagnosticsProperty('resolvedAt', _this.resolvedAt))..add(DiagnosticsProperty('resolutionType', _this.resolutionType))..add(DiagnosticsProperty('relatedExpenseIds', _this.relatedExpenseIds))..add(DiagnosticsProperty('accountId', _this.accountId))..add(DiagnosticsProperty('fromAccountId', _this.fromAccountId))..add(DiagnosticsProperty('toAccountId', _this.toAccountId))..add(DiagnosticsProperty('participantIds', _this.participantIds));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SettlementEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.fromUserId, fromUserId) || other.fromUserId == fromUserId)&&(identical(other.toUserId, toUserId) || other.toUserId == toUserId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.status, status) || other.status == status)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.confirmedAt, confirmedAt) || other.confirmedAt == confirmedAt)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&(identical(other.resolutionType, resolutionType) || other.resolutionType == resolutionType)&&const DeepCollectionEquality().equals(other.relatedExpenseIds, relatedExpenseIds)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.fromAccountId, fromAccountId) || other.fromAccountId == fromAccountId)&&(identical(other.toAccountId, toAccountId) || other.toAccountId == toAccountId)&&const DeepCollectionEquality().equals(other.participantIds, participantIds));
+  final _this = this as SettlementEntity;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SettlementEntity&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.fromUserId, _this.fromUserId) || other.fromUserId == _this.fromUserId)&&(identical(other.toUserId, _this.toUserId) || other.toUserId == _this.toUserId)&&(identical(other.amount, _this.amount) || other.amount == _this.amount)&&(identical(other.status, _this.status) || other.status == _this.status)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.confirmedAt, _this.confirmedAt) || other.confirmedAt == _this.confirmedAt)&&(identical(other.resolvedAt, _this.resolvedAt) || other.resolvedAt == _this.resolvedAt)&&(identical(other.resolutionType, _this.resolutionType) || other.resolutionType == _this.resolutionType)&&const DeepCollectionEquality().equals(other.relatedExpenseIds, _this.relatedExpenseIds)&&(identical(other.accountId, _this.accountId) || other.accountId == _this.accountId)&&(identical(other.fromAccountId, _this.fromAccountId) || other.fromAccountId == _this.fromAccountId)&&(identical(other.toAccountId, _this.toAccountId) || other.toAccountId == _this.toAccountId)&&const DeepCollectionEquality().equals(other.participantIds, _this.participantIds));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,fromUserId,toUserId,amount,status,createdAt,confirmedAt,resolvedAt,resolutionType,const DeepCollectionEquality().hash(relatedExpenseIds),accountId,fromAccountId,toAccountId,const DeepCollectionEquality().hash(participantIds));
+int get hashCode {
+  final _this = this as SettlementEntity;
+  return Object.hash(runtimeType,_this.id,_this.fromUserId,_this.toUserId,_this.amount,_this.status,_this.createdAt,_this.confirmedAt,_this.resolvedAt,_this.resolutionType,const DeepCollectionEquality().hash(_this.relatedExpenseIds),_this.accountId,_this.fromAccountId,_this.toAccountId,const DeepCollectionEquality().hash(_this.participantIds));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'SettlementEntity(id: $id, fromUserId: $fromUserId, toUserId: $toUserId, amount: $amount, status: $status, createdAt: $createdAt, confirmedAt: $confirmedAt, resolvedAt: $resolvedAt, resolutionType: $resolutionType, relatedExpenseIds: $relatedExpenseIds, accountId: $accountId, fromAccountId: $fromAccountId, toAccountId: $toAccountId, participantIds: $participantIds)';
+  final _this = this as SettlementEntity;
+  return 'SettlementEntity(id: ${_this.id}, fromUserId: ${_this.fromUserId}, toUserId: ${_this.toUserId}, amount: ${_this.amount}, status: ${_this.status}, createdAt: ${_this.createdAt}, confirmedAt: ${_this.confirmedAt}, resolvedAt: ${_this.resolvedAt}, resolutionType: ${_this.resolutionType}, relatedExpenseIds: ${_this.relatedExpenseIds}, accountId: ${_this.accountId}, fromAccountId: ${_this.fromAccountId}, toAccountId: ${_this.toAccountId}, participantIds: ${_this.participantIds})';
 }
 
 
@@ -72,7 +79,7 @@ class _$SettlementEntityCopyWithImpl<$Res>
 /// Create a copy of SettlementEntity
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? fromUserId = null,Object? toUserId = null,Object? amount = null,Object? status = null,Object? createdAt = null,Object? confirmedAt = freezed,Object? resolvedAt = freezed,Object? resolutionType = freezed,Object? relatedExpenseIds = freezed,Object? accountId = freezed,Object? fromAccountId = freezed,Object? toAccountId = freezed,Object? participantIds = null,}) {
-  return _then(_self.copyWith(
+  return _then(SettlementEntity(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,fromUserId: null == fromUserId ? _self.fromUserId : fromUserId // ignore: cast_nullable_to_non_nullable
 as String,toUserId: null == toUserId ? _self.toUserId : toUserId // ignore: cast_nullable_to_non_nullable
@@ -222,7 +229,7 @@ return $default(_that.id,_that.fromUserId,_that.toUserId,_that.amount,_that.stat
 @JsonSerializable()
 
 class _SettlementEntity with DiagnosticableTreeMixin implements SettlementEntity {
-  const _SettlementEntity({required this.id, required this.fromUserId, required this.toUserId, required this.amount, required this.status, required this.createdAt, this.confirmedAt, this.resolvedAt, this.resolutionType, final  List<String>? relatedExpenseIds, this.accountId, this.fromAccountId, this.toAccountId, final  List<String> participantIds = const []}): _relatedExpenseIds = relatedExpenseIds,_participantIds = participantIds;
+  const _SettlementEntity({required this.id, required this.fromUserId, required this.toUserId, required this.amount, required this.status, required this.createdAt, this.confirmedAt, this.resolvedAt, this.resolutionType,  List<String>? relatedExpenseIds, this.accountId, this.fromAccountId, this.toAccountId,  List<String> participantIds = const []}): _relatedExpenseIds = relatedExpenseIds,_participantIds = participantIds;
   factory _SettlementEntity.fromJson(Map<String, dynamic> json) => _$SettlementEntityFromJson(json);
 
 @override final  String id;
@@ -266,23 +273,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'SettlementEntity'))
     ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('fromUserId', fromUserId))..add(DiagnosticsProperty('toUserId', toUserId))..add(DiagnosticsProperty('amount', amount))..add(DiagnosticsProperty('status', status))..add(DiagnosticsProperty('createdAt', createdAt))..add(DiagnosticsProperty('confirmedAt', confirmedAt))..add(DiagnosticsProperty('resolvedAt', resolvedAt))..add(DiagnosticsProperty('resolutionType', resolutionType))..add(DiagnosticsProperty('relatedExpenseIds', relatedExpenseIds))..add(DiagnosticsProperty('accountId', accountId))..add(DiagnosticsProperty('fromAccountId', fromAccountId))..add(DiagnosticsProperty('toAccountId', toAccountId))..add(DiagnosticsProperty('participantIds', participantIds));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettlementEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.fromUserId, fromUserId) || other.fromUserId == fromUserId)&&(identical(other.toUserId, toUserId) || other.toUserId == toUserId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.status, status) || other.status == status)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.confirmedAt, confirmedAt) || other.confirmedAt == confirmedAt)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&(identical(other.resolutionType, resolutionType) || other.resolutionType == resolutionType)&&const DeepCollectionEquality().equals(other._relatedExpenseIds, _relatedExpenseIds)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.fromAccountId, fromAccountId) || other.fromAccountId == fromAccountId)&&(identical(other.toAccountId, toAccountId) || other.toAccountId == toAccountId)&&const DeepCollectionEquality().equals(other._participantIds, _participantIds));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _SettlementEntity&&(identical(other.id, id) || other.id == id)&&(identical(other.fromUserId, fromUserId) || other.fromUserId == fromUserId)&&(identical(other.toUserId, toUserId) || other.toUserId == toUserId)&&(identical(other.amount, amount) || other.amount == amount)&&(identical(other.status, status) || other.status == status)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.confirmedAt, confirmedAt) || other.confirmedAt == confirmedAt)&&(identical(other.resolvedAt, resolvedAt) || other.resolvedAt == resolvedAt)&&(identical(other.resolutionType, resolutionType) || other.resolutionType == resolutionType)&&const DeepCollectionEquality().equals(other.relatedExpenseIds, _relatedExpenseIds)&&(identical(other.accountId, accountId) || other.accountId == accountId)&&(identical(other.fromAccountId, fromAccountId) || other.fromAccountId == fromAccountId)&&(identical(other.toAccountId, toAccountId) || other.toAccountId == toAccountId)&&const DeepCollectionEquality().equals(other.participantIds, _participantIds));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,fromUserId,toUserId,amount,status,createdAt,confirmedAt,resolvedAt,resolutionType,const DeepCollectionEquality().hash(_relatedExpenseIds),accountId,fromAccountId,toAccountId,const DeepCollectionEquality().hash(_participantIds));
+int get hashCode {
+    return Object.hash(runtimeType,id,fromUserId,toUserId,amount,status,createdAt,confirmedAt,resolvedAt,resolutionType,const DeepCollectionEquality().hash(_relatedExpenseIds),accountId,fromAccountId,toAccountId,const DeepCollectionEquality().hash(_participantIds));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'SettlementEntity(id: $id, fromUserId: $fromUserId, toUserId: $toUserId, amount: $amount, status: $status, createdAt: $createdAt, confirmedAt: $confirmedAt, resolvedAt: $resolvedAt, resolutionType: $resolutionType, relatedExpenseIds: $relatedExpenseIds, accountId: $accountId, fromAccountId: $fromAccountId, toAccountId: $toAccountId, participantIds: $participantIds)';
+    return 'SettlementEntity(id: $id, fromUserId: $fromUserId, toUserId: $toUserId, amount: $amount, status: $status, createdAt: $createdAt, confirmedAt: $confirmedAt, resolvedAt: $resolvedAt, resolutionType: $resolutionType, relatedExpenseIds: $relatedExpenseIds, accountId: $accountId, fromAccountId: $fromAccountId, toAccountId: $toAccountId, participantIds: $participantIds)';
 }
 
 

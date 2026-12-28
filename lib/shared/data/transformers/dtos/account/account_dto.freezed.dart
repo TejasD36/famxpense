@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'account_dto.dart';
@@ -9,6 +9,7 @@ part of 'account_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,29 @@ $AccountDtoCopyWith<AccountDto> get copyWith => _$AccountDtoCopyWithImpl<Account
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as AccountDto;
   properties
     ..add(DiagnosticsProperty('type', 'AccountDto'))
-    ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('accountName', accountName))..add(DiagnosticsProperty('accountType', accountType))..add(DiagnosticsProperty('currentBalance', currentBalance))..add(DiagnosticsProperty('createdAt', createdAt))..add(DiagnosticsProperty('updatedAt', updatedAt))..add(DiagnosticsProperty('isArchived', isArchived))..add(DiagnosticsProperty('isSavings', isSavings))..add(DiagnosticsProperty('monthlySavingsGoal', monthlySavingsGoal))..add(DiagnosticsProperty('pendingBalanceMutations', pendingBalanceMutations))..add(DiagnosticsProperty('hasPendingMetadataChanges', hasPendingMetadataChanges))..add(DiagnosticsProperty('appliedBalanceMutationIds', appliedBalanceMutationIds))..add(DiagnosticsProperty('isDeleted', isDeleted));
+    ..add(DiagnosticsProperty('id', _this.id))..add(DiagnosticsProperty('userId', _this.userId))..add(DiagnosticsProperty('accountName', _this.accountName))..add(DiagnosticsProperty('accountType', _this.accountType))..add(DiagnosticsProperty('currentBalance', _this.currentBalance))..add(DiagnosticsProperty('createdAt', _this.createdAt))..add(DiagnosticsProperty('updatedAt', _this.updatedAt))..add(DiagnosticsProperty('isArchived', _this.isArchived))..add(DiagnosticsProperty('isSavings', _this.isSavings))..add(DiagnosticsProperty('monthlySavingsGoal', _this.monthlySavingsGoal))..add(DiagnosticsProperty('pendingBalanceMutations', _this.pendingBalanceMutations))..add(DiagnosticsProperty('hasPendingMetadataChanges', _this.hasPendingMetadataChanges))..add(DiagnosticsProperty('appliedBalanceMutationIds', _this.appliedBalanceMutationIds))..add(DiagnosticsProperty('isDeleted', _this.isDeleted));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountDto&&(identical(other.id, id) || other.id == id)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.accountName, accountName) || other.accountName == accountName)&&(identical(other.accountType, accountType) || other.accountType == accountType)&&(identical(other.currentBalance, currentBalance) || other.currentBalance == currentBalance)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.isArchived, isArchived) || other.isArchived == isArchived)&&(identical(other.isSavings, isSavings) || other.isSavings == isSavings)&&(identical(other.monthlySavingsGoal, monthlySavingsGoal) || other.monthlySavingsGoal == monthlySavingsGoal)&&const DeepCollectionEquality().equals(other.pendingBalanceMutations, pendingBalanceMutations)&&(identical(other.hasPendingMetadataChanges, hasPendingMetadataChanges) || other.hasPendingMetadataChanges == hasPendingMetadataChanges)&&const DeepCollectionEquality().equals(other.appliedBalanceMutationIds, appliedBalanceMutationIds)&&(identical(other.isDeleted, isDeleted) || other.isDeleted == isDeleted));
+  final _this = this as AccountDto;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AccountDto&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&(identical(other.accountName, _this.accountName) || other.accountName == _this.accountName)&&(identical(other.accountType, _this.accountType) || other.accountType == _this.accountType)&&(identical(other.currentBalance, _this.currentBalance) || other.currentBalance == _this.currentBalance)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&(identical(other.isArchived, _this.isArchived) || other.isArchived == _this.isArchived)&&(identical(other.isSavings, _this.isSavings) || other.isSavings == _this.isSavings)&&(identical(other.monthlySavingsGoal, _this.monthlySavingsGoal) || other.monthlySavingsGoal == _this.monthlySavingsGoal)&&const DeepCollectionEquality().equals(other.pendingBalanceMutations, _this.pendingBalanceMutations)&&(identical(other.hasPendingMetadataChanges, _this.hasPendingMetadataChanges) || other.hasPendingMetadataChanges == _this.hasPendingMetadataChanges)&&const DeepCollectionEquality().equals(other.appliedBalanceMutationIds, _this.appliedBalanceMutationIds)&&(identical(other.isDeleted, _this.isDeleted) || other.isDeleted == _this.isDeleted));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,userId,accountName,accountType,currentBalance,createdAt,updatedAt,isArchived,isSavings,monthlySavingsGoal,const DeepCollectionEquality().hash(pendingBalanceMutations),hasPendingMetadataChanges,const DeepCollectionEquality().hash(appliedBalanceMutationIds),isDeleted);
+int get hashCode {
+  final _this = this as AccountDto;
+  return Object.hash(runtimeType,_this.id,_this.userId,_this.accountName,_this.accountType,_this.currentBalance,_this.createdAt,_this.updatedAt,_this.isArchived,_this.isSavings,_this.monthlySavingsGoal,const DeepCollectionEquality().hash(_this.pendingBalanceMutations),_this.hasPendingMetadataChanges,const DeepCollectionEquality().hash(_this.appliedBalanceMutationIds),_this.isDeleted);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountDto(id: $id, userId: $userId, accountName: $accountName, accountType: $accountType, currentBalance: $currentBalance, createdAt: $createdAt, updatedAt: $updatedAt, isArchived: $isArchived, isSavings: $isSavings, monthlySavingsGoal: $monthlySavingsGoal, pendingBalanceMutations: $pendingBalanceMutations, hasPendingMetadataChanges: $hasPendingMetadataChanges, appliedBalanceMutationIds: $appliedBalanceMutationIds, isDeleted: $isDeleted)';
+  final _this = this as AccountDto;
+  return 'AccountDto(id: ${_this.id}, userId: ${_this.userId}, accountName: ${_this.accountName}, accountType: ${_this.accountType}, currentBalance: ${_this.currentBalance}, createdAt: ${_this.createdAt}, updatedAt: ${_this.updatedAt}, isArchived: ${_this.isArchived}, isSavings: ${_this.isSavings}, monthlySavingsGoal: ${_this.monthlySavingsGoal}, pendingBalanceMutations: ${_this.pendingBalanceMutations}, hasPendingMetadataChanges: ${_this.hasPendingMetadataChanges}, appliedBalanceMutationIds: ${_this.appliedBalanceMutationIds}, isDeleted: ${_this.isDeleted})';
 }
 
 
@@ -72,7 +79,7 @@ class _$AccountDtoCopyWithImpl<$Res>
 /// Create a copy of AccountDto
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? userId = null,Object? accountName = null,Object? accountType = null,Object? currentBalance = null,Object? createdAt = null,Object? updatedAt = null,Object? isArchived = null,Object? isSavings = null,Object? monthlySavingsGoal = null,Object? pendingBalanceMutations = null,Object? hasPendingMetadataChanges = null,Object? appliedBalanceMutationIds = null,Object? isDeleted = null,}) {
-  return _then(_self.copyWith(
+  return _then(AccountDto(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,accountName: null == accountName ? _self.accountName : accountName // ignore: cast_nullable_to_non_nullable
@@ -222,7 +229,7 @@ return $default(_that.id,_that.userId,_that.accountName,_that.accountType,_that.
 @JsonSerializable()
 
 class _AccountDto with DiagnosticableTreeMixin implements AccountDto {
-  const _AccountDto({@HiveField(0) required this.id, @HiveField(1) required this.userId, @HiveField(2) required this.accountName, @HiveField(3) required this.accountType, @HiveField(4) required this.currentBalance, @HiveField(5) required this.createdAt, @HiveField(6) required this.updatedAt, @HiveField(7) this.isArchived = false, @HiveField(8) this.isSavings = false, @HiveField(9) this.monthlySavingsGoal = 0.0, @HiveField(10) final  Map<String, double> pendingBalanceMutations = const {}, @HiveField(11) this.hasPendingMetadataChanges = false, @HiveField(12) final  List<String> appliedBalanceMutationIds = const [], @HiveField(13) this.isDeleted = false}): _pendingBalanceMutations = pendingBalanceMutations,_appliedBalanceMutationIds = appliedBalanceMutationIds;
+  const _AccountDto({@HiveField(0) required this.id, @HiveField(1) required this.userId, @HiveField(2) required this.accountName, @HiveField(3) required this.accountType, @HiveField(4) required this.currentBalance, @HiveField(5) required this.createdAt, @HiveField(6) required this.updatedAt, @HiveField(7) this.isArchived = false, @HiveField(8) this.isSavings = false, @HiveField(9) this.monthlySavingsGoal = 0.0, @HiveField(10)  Map<String, double> pendingBalanceMutations = const {}, @HiveField(11) this.hasPendingMetadataChanges = false, @HiveField(12)  List<String> appliedBalanceMutationIds = const [], @HiveField(13) this.isDeleted = false}): _pendingBalanceMutations = pendingBalanceMutations,_appliedBalanceMutationIds = appliedBalanceMutationIds;
   factory _AccountDto.fromJson(Map<String, dynamic> json) => _$AccountDtoFromJson(json);
 
 @override@HiveField(0) final  String id;
@@ -264,23 +271,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'AccountDto'))
     ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('userId', userId))..add(DiagnosticsProperty('accountName', accountName))..add(DiagnosticsProperty('accountType', accountType))..add(DiagnosticsProperty('currentBalance', currentBalance))..add(DiagnosticsProperty('createdAt', createdAt))..add(DiagnosticsProperty('updatedAt', updatedAt))..add(DiagnosticsProperty('isArchived', isArchived))..add(DiagnosticsProperty('isSavings', isSavings))..add(DiagnosticsProperty('monthlySavingsGoal', monthlySavingsGoal))..add(DiagnosticsProperty('pendingBalanceMutations', pendingBalanceMutations))..add(DiagnosticsProperty('hasPendingMetadataChanges', hasPendingMetadataChanges))..add(DiagnosticsProperty('appliedBalanceMutationIds', appliedBalanceMutationIds))..add(DiagnosticsProperty('isDeleted', isDeleted));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountDto&&(identical(other.id, id) || other.id == id)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.accountName, accountName) || other.accountName == accountName)&&(identical(other.accountType, accountType) || other.accountType == accountType)&&(identical(other.currentBalance, currentBalance) || other.currentBalance == currentBalance)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.isArchived, isArchived) || other.isArchived == isArchived)&&(identical(other.isSavings, isSavings) || other.isSavings == isSavings)&&(identical(other.monthlySavingsGoal, monthlySavingsGoal) || other.monthlySavingsGoal == monthlySavingsGoal)&&const DeepCollectionEquality().equals(other._pendingBalanceMutations, _pendingBalanceMutations)&&(identical(other.hasPendingMetadataChanges, hasPendingMetadataChanges) || other.hasPendingMetadataChanges == hasPendingMetadataChanges)&&const DeepCollectionEquality().equals(other._appliedBalanceMutationIds, _appliedBalanceMutationIds)&&(identical(other.isDeleted, isDeleted) || other.isDeleted == isDeleted));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _AccountDto&&(identical(other.id, id) || other.id == id)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.accountName, accountName) || other.accountName == accountName)&&(identical(other.accountType, accountType) || other.accountType == accountType)&&(identical(other.currentBalance, currentBalance) || other.currentBalance == currentBalance)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.isArchived, isArchived) || other.isArchived == isArchived)&&(identical(other.isSavings, isSavings) || other.isSavings == isSavings)&&(identical(other.monthlySavingsGoal, monthlySavingsGoal) || other.monthlySavingsGoal == monthlySavingsGoal)&&const DeepCollectionEquality().equals(other.pendingBalanceMutations, _pendingBalanceMutations)&&(identical(other.hasPendingMetadataChanges, hasPendingMetadataChanges) || other.hasPendingMetadataChanges == hasPendingMetadataChanges)&&const DeepCollectionEquality().equals(other.appliedBalanceMutationIds, _appliedBalanceMutationIds)&&(identical(other.isDeleted, isDeleted) || other.isDeleted == isDeleted));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,userId,accountName,accountType,currentBalance,createdAt,updatedAt,isArchived,isSavings,monthlySavingsGoal,const DeepCollectionEquality().hash(_pendingBalanceMutations),hasPendingMetadataChanges,const DeepCollectionEquality().hash(_appliedBalanceMutationIds),isDeleted);
+int get hashCode {
+    return Object.hash(runtimeType,id,userId,accountName,accountType,currentBalance,createdAt,updatedAt,isArchived,isSavings,monthlySavingsGoal,const DeepCollectionEquality().hash(_pendingBalanceMutations),hasPendingMetadataChanges,const DeepCollectionEquality().hash(_appliedBalanceMutationIds),isDeleted);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'AccountDto(id: $id, userId: $userId, accountName: $accountName, accountType: $accountType, currentBalance: $currentBalance, createdAt: $createdAt, updatedAt: $updatedAt, isArchived: $isArchived, isSavings: $isSavings, monthlySavingsGoal: $monthlySavingsGoal, pendingBalanceMutations: $pendingBalanceMutations, hasPendingMetadataChanges: $hasPendingMetadataChanges, appliedBalanceMutationIds: $appliedBalanceMutationIds, isDeleted: $isDeleted)';
+    return 'AccountDto(id: $id, userId: $userId, accountName: $accountName, accountType: $accountType, currentBalance: $currentBalance, createdAt: $createdAt, updatedAt: $updatedAt, isArchived: $isArchived, isSavings: $isSavings, monthlySavingsGoal: $monthlySavingsGoal, pendingBalanceMutations: $pendingBalanceMutations, hasPendingMetadataChanges: $hasPendingMetadataChanges, appliedBalanceMutationIds: $appliedBalanceMutationIds, isDeleted: $isDeleted)';
 }
 
 

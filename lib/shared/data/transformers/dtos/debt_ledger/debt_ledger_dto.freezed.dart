@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'debt_ledger_dto.dart';
@@ -9,6 +9,7 @@ part of 'debt_ledger_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,29 @@ $DebtLedgerDtoCopyWith<DebtLedgerDto> get copyWith => _$DebtLedgerDtoCopyWithImp
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as DebtLedgerDto;
   properties
     ..add(DiagnosticsProperty('type', 'DebtLedgerDto'))
-    ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('userA', userA))..add(DiagnosticsProperty('userB', userB))..add(DiagnosticsProperty('netBalance', netBalance))..add(DiagnosticsProperty('updatedAt', updatedAt))..add(DiagnosticsProperty('pendingMutations', pendingMutations))..add(DiagnosticsProperty('appliedMutationIds', appliedMutationIds));
+    ..add(DiagnosticsProperty('id', _this.id))..add(DiagnosticsProperty('userA', _this.userA))..add(DiagnosticsProperty('userB', _this.userB))..add(DiagnosticsProperty('netBalance', _this.netBalance))..add(DiagnosticsProperty('updatedAt', _this.updatedAt))..add(DiagnosticsProperty('pendingMutations', _this.pendingMutations))..add(DiagnosticsProperty('appliedMutationIds', _this.appliedMutationIds));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is DebtLedgerDto&&(identical(other.id, id) || other.id == id)&&(identical(other.userA, userA) || other.userA == userA)&&(identical(other.userB, userB) || other.userB == userB)&&(identical(other.netBalance, netBalance) || other.netBalance == netBalance)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.pendingMutations, pendingMutations)&&const DeepCollectionEquality().equals(other.appliedMutationIds, appliedMutationIds));
+  final _this = this as DebtLedgerDto;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DebtLedgerDto&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.userA, _this.userA) || other.userA == _this.userA)&&(identical(other.userB, _this.userB) || other.userB == _this.userB)&&(identical(other.netBalance, _this.netBalance) || other.netBalance == _this.netBalance)&&(identical(other.updatedAt, _this.updatedAt) || other.updatedAt == _this.updatedAt)&&const DeepCollectionEquality().equals(other.pendingMutations, _this.pendingMutations)&&const DeepCollectionEquality().equals(other.appliedMutationIds, _this.appliedMutationIds));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,userA,userB,netBalance,updatedAt,const DeepCollectionEquality().hash(pendingMutations),const DeepCollectionEquality().hash(appliedMutationIds));
+int get hashCode {
+  final _this = this as DebtLedgerDto;
+  return Object.hash(runtimeType,_this.id,_this.userA,_this.userB,_this.netBalance,_this.updatedAt,const DeepCollectionEquality().hash(_this.pendingMutations),const DeepCollectionEquality().hash(_this.appliedMutationIds));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'DebtLedgerDto(id: $id, userA: $userA, userB: $userB, netBalance: $netBalance, updatedAt: $updatedAt, pendingMutations: $pendingMutations, appliedMutationIds: $appliedMutationIds)';
+  final _this = this as DebtLedgerDto;
+  return 'DebtLedgerDto(id: ${_this.id}, userA: ${_this.userA}, userB: ${_this.userB}, netBalance: ${_this.netBalance}, updatedAt: ${_this.updatedAt}, pendingMutations: ${_this.pendingMutations}, appliedMutationIds: ${_this.appliedMutationIds})';
 }
 
 
@@ -72,7 +79,7 @@ class _$DebtLedgerDtoCopyWithImpl<$Res>
 /// Create a copy of DebtLedgerDto
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? userA = null,Object? userB = null,Object? netBalance = null,Object? updatedAt = null,Object? pendingMutations = null,Object? appliedMutationIds = null,}) {
-  return _then(_self.copyWith(
+  return _then(DebtLedgerDto(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,userA: null == userA ? _self.userA : userA // ignore: cast_nullable_to_non_nullable
 as String,userB: null == userB ? _self.userB : userB // ignore: cast_nullable_to_non_nullable
@@ -215,7 +222,7 @@ return $default(_that.id,_that.userA,_that.userB,_that.netBalance,_that.updatedA
 @JsonSerializable()
 
 class _DebtLedgerDto with DiagnosticableTreeMixin implements DebtLedgerDto {
-  const _DebtLedgerDto({@HiveField(0) required this.id, @HiveField(1) required this.userA, @HiveField(2) required this.userB, @HiveField(3) required this.netBalance, @HiveField(4) required this.updatedAt, @HiveField(5) final  Map<String, double> pendingMutations = const {}, @HiveField(6) final  List<String> appliedMutationIds = const []}): _pendingMutations = pendingMutations,_appliedMutationIds = appliedMutationIds;
+  const _DebtLedgerDto({@HiveField(0) required this.id, @HiveField(1) required this.userA, @HiveField(2) required this.userB, @HiveField(3) required this.netBalance, @HiveField(4) required this.updatedAt, @HiveField(5)  Map<String, double> pendingMutations = const {}, @HiveField(6)  List<String> appliedMutationIds = const []}): _pendingMutations = pendingMutations,_appliedMutationIds = appliedMutationIds;
   factory _DebtLedgerDto.fromJson(Map<String, dynamic> json) => _$DebtLedgerDtoFromJson(json);
 
 @override@HiveField(0) final  String id;
@@ -250,23 +257,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'DebtLedgerDto'))
     ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('userA', userA))..add(DiagnosticsProperty('userB', userB))..add(DiagnosticsProperty('netBalance', netBalance))..add(DiagnosticsProperty('updatedAt', updatedAt))..add(DiagnosticsProperty('pendingMutations', pendingMutations))..add(DiagnosticsProperty('appliedMutationIds', appliedMutationIds));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DebtLedgerDto&&(identical(other.id, id) || other.id == id)&&(identical(other.userA, userA) || other.userA == userA)&&(identical(other.userB, userB) || other.userB == userB)&&(identical(other.netBalance, netBalance) || other.netBalance == netBalance)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other._pendingMutations, _pendingMutations)&&const DeepCollectionEquality().equals(other._appliedMutationIds, _appliedMutationIds));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _DebtLedgerDto&&(identical(other.id, id) || other.id == id)&&(identical(other.userA, userA) || other.userA == userA)&&(identical(other.userB, userB) || other.userB == userB)&&(identical(other.netBalance, netBalance) || other.netBalance == netBalance)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&const DeepCollectionEquality().equals(other.pendingMutations, _pendingMutations)&&const DeepCollectionEquality().equals(other.appliedMutationIds, _appliedMutationIds));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,userA,userB,netBalance,updatedAt,const DeepCollectionEquality().hash(_pendingMutations),const DeepCollectionEquality().hash(_appliedMutationIds));
+int get hashCode {
+    return Object.hash(runtimeType,id,userA,userB,netBalance,updatedAt,const DeepCollectionEquality().hash(_pendingMutations),const DeepCollectionEquality().hash(_appliedMutationIds));
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'DebtLedgerDto(id: $id, userA: $userA, userB: $userB, netBalance: $netBalance, updatedAt: $updatedAt, pendingMutations: $pendingMutations, appliedMutationIds: $appliedMutationIds)';
+    return 'DebtLedgerDto(id: $id, userA: $userA, userB: $userB, netBalance: $netBalance, updatedAt: $updatedAt, pendingMutations: $pendingMutations, appliedMutationIds: $appliedMutationIds)';
 }
 
 

@@ -36,4 +36,5 @@ const _$NotificationTypeEnumMap = {
   NotificationType.settlementRequest: 'settlementRequest',
   NotificationType.settlementConfirmed: 'settlementConfirmed',
   NotificationType.settlementRejected: 'settlementRejected',
+  NotificationType.lowBalance: 'lowBalance',
 };
