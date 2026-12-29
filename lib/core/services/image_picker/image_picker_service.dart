@@ -33,6 +33,12 @@ class ImagePickerService {
     required BuildContext context,
     required ImagePickPurpose purpose,
   }) async {
+    if (kIsWeb) {
+      final picked = await _pickFromWebSourceSheet(context);
+      if (picked == null || !context.mounted) return null;
+      return _prepare(picked, purpose: purpose, context: context);
+    }
+
     final source = await _chooseSource(context);
     if (source == null || !context.mounted) return null;
 
@@ -131,6 +137,48 @@ class ImagePickerService {
         ),
       ),
     );
+  }
+
+  Future<XFile?> _pickFromWebSourceSheet(BuildContext context) async {
+    Future<XFile?>? pickFuture;
+
+    await showModalBottomSheet<void>(
+      context: context,
+      showDragHandle: true,
+      builder: (sheetContext) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ListTile(
+              leading: const Icon(Icons.camera_alt_outlined),
+              title: const Text('Take photo'),
+              onTap: () {
+                // Start the browser file input inside this trusted tap. Mobile
+                // Safari may block it if launched after awaiting sheet close.
+                pickFuture = _picker.pickImage(
+                  source: ImageSource.camera,
+                  requestFullMetadata: false,
+                );
+                Navigator.pop(sheetContext);
+              },
+            ),
+            ListTile(
+              leading: const Icon(Icons.photo_library_outlined),
+              title: const Text('Choose from gallery'),
+              onTap: () {
+                pickFuture = _picker.pickImage(
+                  source: ImageSource.gallery,
+                  requestFullMetadata: false,
+                );
+                Navigator.pop(sheetContext);
+              },
+            ),
+          ],
+        ),
+      ),
+    );
+
+    return pickFuture == null ? null : await pickFuture;
   }
 
   Future<PreparedPickedImage> _prepare(
